@@ -1,0 +1,407 @@
+{
+ "target_fpr": 0.01,
+ "test": {
+  "threshold": 2.993761133722458,
+  "family_macro_recall": 0.8830903934215614,
+  "family_macro_recall_ci": [
+   0.8114,
+   0.9469
+  ],
+  "family_macro_recall_min10": 0.8880938547340351,
+  "family_macro_recall_min10_ci": [
+   0.7903,
+   0.952
+  ],
+  "sample_recall": 0.9111709286675639,
+  "sample_recall_ci": [
+   0.8693,
+   0.9443
+  ],
+  "fpr": 0.0076824583866837385,
+  "fpr_ci": [
+   0.0043,
+   0.0111
+  ],
+  "false_positives": 18,
+  "tp": 677,
+  "fp": 18,
+  "tn": 2325,
+  "fn": 66,
+  "accuracy": 0.9727802981205443,
+  "precision": 0.9741007194244604,
+  "f1": 0.9415855354659248,
+  "auroc": 0.9923020319395881,
+  "auprc": 0.9829912452532508,
+  "oracle_recall_at_target_fpr": 0.9165545087483177,
+  "n_ransomware": 743,
+  "n_benign": 2343,
+  "n_families": 54,
+  "n_families_min10": 17,
+  "families_fully_missed": 2
+ },
+ "val": {
+  "threshold": 2.993761133722458,
+  "family_macro_recall": 0.9498851024546244,
+  "family_macro_recall_ci": [
+   0.9149,
+   0.9788
+  ],
+  "family_macro_recall_min10": 0.9580914437641214,
+  "family_macro_recall_min10_ci": [
+   0.9339,
+   0.9787
+  ],
+  "sample_recall": 0.9633898305084746,
+  "sample_recall_ci": [
+   0.9266,
+   0.9795
+  ],
+  "fpr": 0.009816474605207,
+  "fpr_ci": [
+   0.006,
+   0.0137
+  ],
+  "false_positives": 23,
+  "tp": 1421,
+  "fp": 23,
+  "tn": 2320,
+  "fn": 54,
+  "accuracy": 0.9798323729701415,
+  "precision": 0.9840720221606648,
+  "f1": 0.9736211031175059,
+  "auroc": 0.9973361690430202,
+  "auprc": 0.9964165411505989,
+  "oracle_recall_at_target_fpr": 0.9633898305084746,
+  "n_ransomware": 1475,
+  "n_benign": 2343,
+  "n_families": 40,
+  "n_families_min10": 19,
+  "families_fully_missed": 0
+ },
+ "test_per_family": [
+  {
+   "family": "Sodinokibi",
+   "samples": 111,
+   "detected": 101,
+   "recall": 0.9099099099099099
+  },
+  {
+   "family": "Medusa",
+   "samples": 80,
+   "detected": 78,
+   "recall": 0.975
+  },
+  {
+   "family": "Locky",
+   "samples": 79,
+   "detected": 76,
+   "recall": 0.9620253164556962
+  },
+  {
+   "family": "Hive",
+   "samples": 56,
+   "detected": 46,
+   "recall": 0.8214285714285714
+  },
+  {
+   "family": "HiddenTear",
+   "samples": 44,
+   "detected": 42,
+   "recall": 0.9545454545454546
+  },
+  {
+   "family": "Chaos",
+   "samples": 43,
+   "detected": 43,
+   "recall": 1.0
+  },
+  {
+   "family": "Avaddon",
+   "samples": 37,
+   "detected": 36,
+   "recall": 0.972972972972973
+  },
+  {
+   "family": "TorrentLocker",
+   "samples": 36,
+   "detected": 30,
+   "recall": 0.8333333333333334
+  },
+  {
+   "family": "CryptoLocker",
+   "samples": 23,
+   "detected": 21,
+   "recall": 0.9130434782608695
+  },
+  {
+   "family": "BlackMatter",
+   "samples": 20,
+   "detected": 17,
+   "recall": 0.85
+  },
+  {
+   "family": "Troldesh",
+   "samples": 19,
+   "detected": 19,
+   "recall": 1.0
+  },
+  {
+   "family": "Knight",
+   "samples": 18,
+   "detected": 17,
+   "recall": 0.9444444444444444
+  },
+  {
+   "family": "LockFile",
+   "samples": 17,
+   "detected": 14,
+   "recall": 0.8235294117647058
+  },
+  {
+   "family": "Hermes",
+   "samples": 15,
+   "detected": 15,
+   "recall": 1.0
+  },
+  {
+   "family": "INCRansom",
+   "samples": 15,
+   "detected": 15,
+   "recall": 1.0
+  },
+  {
+   "family": "Cactus",
+   "samples": 14,
+   "detected": 3,
+   "recall": 0.21428571428571427
+  },
+  {
+   "family": "CryptConsole",
+   "samples": 13,
+   "detected": 12,
+   "recall": 0.9230769230769231
+  },
+  {
+   "family": "AxLocker",
+   "samples": 8,
+   "detected": 7,
+   "recall": 0.875
+  },
+  {
+   "family": "HelloKitty",
+   "samples": 7,
+   "detected": 7,
+   "recall": 1.0
+  },
+  {
+   "family": "Hunters",
+   "samples": 7,
+   "detected": 5,
+   "recall": 0.7142857142857143
+  },
+  {
+   "family": "Maze",
+   "samples": 7,
+   "detected": 7,
+   "recall": 1.0
+  },
+  {
+   "family": "Mespinoza",
+   "samples": 7,
+   "detected": 7,
+   "recall": 1.0
+  },
+  {
+   "family": "Trigona",
+   "samples": 7,
+   "detected": 7,
+   "recall": 1.0
+  },
+  {
+   "family": "LolKek",
+   "samples": 6,
+   "detected": 5,
+   "recall": 0.8333333333333334
+  },
+  {
+   "family": "Dharma",
+   "samples": 5,
+   "detected": 5,
+   "recall": 1.0
+  },
+  {
+   "family": "Surtr",
+   "samples": 4,
+   "detected": 4,
+   "recall": 1.0
+  },
+  {
+   "family": "Cicada",
+   "samples": 3,
+   "detected": 1,
+   "recall": 0.3333333333333333
+  },
+  {
+   "family": "Cuba",
+   "samples": 3,
+   "detected": 3,
+   "recall": 1.0
+  },
+  {
+   "family": "Ghost",
+   "samples": 3,
+   "detected": 1,
+   "recall": 0.3333333333333333
+  },
+  {
+   "family": "JSWorm",
+   "samples": 3,
+   "detected": 3,
+   "recall": 1.0
+  },
+  {
+   "family": "LockCrypt",
+   "samples": 3,
+   "detected": 3,
+   "recall": 1.0
+  },
+  {
+   "family": "Satan",
+   "samples": 3,
+   "detected": 3,
+   "recall": 1.0
+  },
+  {
+   "family": "DarkBit",
+   "samples": 2,
+   "detected": 1,
+   "recall": 0.5
+  },
+  {
+   "family": "Mischa",
+   "samples": 2,
+   "detected": 2,
+   "recall": 1.0
+  },
+  {
+   "family": "Nefilim",
+   "samples": 2,
+   "detected": 2,
+   "recall": 1.0
+  },
+  {
+   "family": "Ranion",
+   "samples": 2,
+   "detected": 2,
+   "recall": 1.0
+  },
+  {
+   "family": "SFile",
+   "samples": 2,
+   "detected": 2,
+   "recall": 1.0
+  },
+  {
+   "family": "BTCWare",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "BlackSnake",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "Blue Eagle",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "Colossus",
+   "samples": 1,
+   "detected": 0,
+   "recall": 0.0
+  },
+  {
+   "family": "CryLock",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "Crypt888",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "EncoderCSL",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "Everbe",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "FreeMe",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "Karo",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "KeyPass",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "KillerLocker",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "Nevada",
+   "samples": 1,
+   "detected": 0,
+   "recall": 0.0
+  },
+  {
+   "family": "RTM Locker",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "RegretLocker",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "Stupid",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  },
+  {
+   "family": "Syrk",
+   "samples": 1,
+   "detected": 1,
+   "recall": 1.0
+  }
+ ]
+}

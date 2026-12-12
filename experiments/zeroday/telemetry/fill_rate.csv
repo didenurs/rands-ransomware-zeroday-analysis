@@ -1,0 +1,17 @@
+category,benign_%,ransomware_%
+accessed_files,98.7,96.0
+created_files,55.9,91.9
+deleted_files,61.3,87.3
+changed_files,1.8,27.5
+accessed_registry_keys,98.9,93.5
+created_registry_keys,39.0,88.5
+network_traffic_ips,70.6,88.2
+network_dns_lookups,44.7,82.8
+created_process,70.7,95.8
+killed_process,88.5,95.3
+processes_tree,92.0,97.5
+accessed_mutexes,43.2,54.4
+created_mutexes,58.2,81.6
+loaded_modules,80.3,93.0
+executed_commands,70.4,93.0
+critical_api_calls,35.1,74.6

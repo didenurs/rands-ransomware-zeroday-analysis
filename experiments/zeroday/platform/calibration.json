@@ -1,0 +1,17 @@
+{
+ "split": "exe_vrw",
+ "split_seed": 0,
+ "run": "vrw_guide_t64num_k4",
+ "proto_checkpoint": "experiments/zeroday/proto/vrw_guide_t64num_k4_s0/model.pt",
+ "tokens": 64,
+ "numbers": "num",
+ "target_fpr": 0.01,
+ "proto_threshold": 2.542508125305176,
+ "proto_threshold_recomputed": 2.542508125305176,
+ "svm_threshold": -0.17885639448048368,
+ "ensemble_threshold": 2.6921854032957224,
+ "proto_val_benign_mean": -11.380474260817804,
+ "proto_val_benign_std": 3.9119279302251093,
+ "svm_val_benign_mean": -1.523048230132374,
+ "svm_val_benign_std": 0.5382995052761282
+}

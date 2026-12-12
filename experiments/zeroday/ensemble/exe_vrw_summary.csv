@@ -1,0 +1,8 @@
+model,family_macro_recall_mean,family_macro_recall_std,family_macro_recall_min10_mean,family_macro_recall_min10_std,sample_recall_mean,sample_recall_std,fpr_mean,fpr_std,auroc_mean,auroc_std
+LinearSVM,0.8802,0.0604,0.8979,0.0345,0.9195,0.0222,0.0108,0.0028,0.9912,0.0007
+vrw_guide_t64num_k4,0.8589,0.0709,0.8694,0.0498,0.8921,0.0458,0.0137,0.0064,0.9841,0.0037
+vrw_guide_t64num_k4+LinearSVM,0.9089,0.0484,0.9138,0.0353,0.9362,0.0271,0.0127,0.003,0.9922,0.0009
+vrw_guide_t64num_k4_norank,0.872,0.0606,0.8628,0.0376,0.8926,0.0381,0.0135,0.0058,0.9847,0.0029
+vrw_guide_t64num_k4_norank+LinearSVM,0.9177,0.0419,0.9205,0.0281,0.9377,0.0244,0.0114,0.0032,0.9922,0.0006
+vrw_guide_t64num_linear,0.8551,0.0863,0.8609,0.0671,0.89,0.0545,0.0138,0.0079,0.9826,0.005
+vrw_guide_t64num_linear+LinearSVM,0.89,0.0645,0.9001,0.0459,0.9195,0.0394,0.0124,0.0063,0.9919,0.001

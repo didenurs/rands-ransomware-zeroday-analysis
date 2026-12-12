@@ -1,0 +1,42 @@
+{
+ "reports": 200,
+ "model_load_s": 0.57,
+ "threads": 4,
+ "cpu": "13th Gen Intel Core i7-1355U",
+ "python": "3.12.0",
+ "report_size_kb": {
+  "median": 25.3,
+  "p95": 195.9,
+  "max": 285.9
+ },
+ "events_per_report": {
+  "median": 347.0,
+  "p95": 2204.7,
+  "max": 3410.0
+ },
+ "end_to_end_ms": {
+  "median": 26.0,
+  "p95": 86.2,
+  "max": 121.3
+ },
+ "parse_ms": {
+  "median": 10.1,
+  "p95": 60.5,
+  "max": 90.6
+ },
+ "model_and_explanation_ms": {
+  "median": 8.6,
+  "p95": 12.4,
+  "max": 16.3
+ },
+ "baseline_ms": {
+  "median": 3.7,
+  "p95": 10.2,
+  "max": 14.3
+ },
+ "share_within_1s": 1.0,
+ "max_abs_diff_vs_saved": {
+  "prototype_logit": 2.86102294921875e-06,
+  "linearsvm": 0.0
+ }
+}

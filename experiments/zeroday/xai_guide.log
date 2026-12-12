@@ -1,0 +1,53 @@
+seed 0 done
+seed 1 done
+seed 2 done
+                                mean_drop_mean  mean_drop_std  flip_rate_mean
+group method                 k                                               
+TP    occlusion              1           1.416          0.228           0.121
+                             2           2.589          0.291           0.227
+                             3           3.628          0.340           0.322
+      occlusion-minus-random 1           1.324          0.231           1.000
+                             2           2.387          0.315           1.000
+                             3           3.308          0.391           0.999
+      prototype              1           0.661          0.440           0.059
+                             2           1.148          0.600           0.096
+                             3           1.643          0.665           0.132
+      prototype-minus-random 1           0.570          0.445           0.808
+                             2           0.946          0.636           0.848
+                             3           1.323          0.723           0.877
+      random                 1           0.091          0.009           0.022
+                             2           0.202          0.045           0.038
+                             3           0.320          0.065           0.053
+FP    occlusion              1           2.722          0.141           0.671
+                             2           4.386          0.369           0.770
+                             3           5.786          0.888           0.895
+      occlusion-minus-random 1           2.573          0.108           1.000
+                             2           3.892          0.693           1.000
+                             3           5.138          1.024           1.000
+      prototype              1           1.232          0.388           0.407
+                             2           2.515          0.401           0.572
+                             3           3.380          0.151           0.687
+      prototype-minus-random 1           1.083          0.320           0.846
+                             2           2.021          0.551           0.924
+                             3           2.732          0.135           0.904
+      random                 1           0.149          0.070           0.174
+                             2           0.494          0.387           0.241
+                             3           0.649          0.229           0.292
+                        present_rate  mean_drop  top1_rate  mean_contribution
+category                                                                     
+network_dns_lookups            0.837      0.824      0.404              1.005
+created_registry_keys          0.886      0.301      0.099              0.826
+loaded_modules                 0.950      0.261      0.089              0.634
+created_files                  0.923      0.192      0.064              0.955
+changed_files                  0.239      0.122      0.020              0.730
+created_mutexes                0.833      0.088      0.045              0.705
+deleted_files                  0.836      0.081      0.034              0.796
+created_process                0.938      0.040      0.020              0.918
+executed_commands              0.928      0.015      0.089              0.906
+network_traffic_ips            0.871      0.014      0.008              0.587
+critical_api_calls             0.745      0.014      0.036              0.794
+processes_tree                 0.969     -0.057      0.041              0.803
+accessed_mutexes               0.583     -0.101      0.007              0.762
+accessed_files                 0.977     -0.123      0.018              0.517
+accessed_registry_keys         0.941     -0.155      0.016              0.368
+killed_process                 0.945     -0.236      0.009              0.856

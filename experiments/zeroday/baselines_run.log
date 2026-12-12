@@ -1,0 +1,133 @@
+token cache loaded in 29s
+[exe_allfam_s0] tfidf (47598, 15000) in 108s
+[exe_allfam_s0] LogisticRegression trained in 1.4s
+[exe_allfam_s0] LinearSVM trained in 3.4s
+[exe_allfam_s0] XGBoost trained in 610.2s
+[exe_allfam_s0] RandomForest trained in 19.4s
+[exe_allfam_s0] MLP_SVD trained in 27.6s
+[exe_allfam_s0] LogisticRegression famMacroR=0.830 R=0.916 testFPR=0.0102 | default thr: FPR=0.0576 R=0.978
+[exe_allfam_s0] LinearSVM          famMacroR=0.884 R=0.944 testFPR=0.0085 | default thr: FPR=0.0363 R=0.979
+[exe_allfam_s0] XGBoost            famMacroR=0.873 R=0.935 testFPR=0.0081 | default thr: FPR=0.0410 R=0.976
+[exe_allfam_s0] RandomForest       famMacroR=0.707 R=0.831 testFPR=0.0077 | default thr: FPR=0.0892 R=0.964
+[exe_allfam_s0] MLP_SVD            famMacroR=0.819 R=0.908 testFPR=0.0081 | default thr: FPR=0.0431 R=0.971
+[exe_allfam_s1] tfidf (47968, 15000) in 50s
+[exe_allfam_s1] LogisticRegression trained in 1.2s
+[exe_allfam_s1] LinearSVM trained in 3.2s
+[exe_allfam_s1] XGBoost trained in 612.6s
+[exe_allfam_s1] RandomForest trained in 18.2s
+[exe_allfam_s1] MLP_SVD trained in 23.5s
+[exe_allfam_s1] LogisticRegression famMacroR=0.840 R=0.937 testFPR=0.0124 | default thr: FPR=0.0602 R=0.970
+[exe_allfam_s1] LinearSVM          famMacroR=0.899 R=0.947 testFPR=0.0120 | default thr: FPR=0.0393 R=0.976
+[exe_allfam_s1] XGBoost            famMacroR=0.842 R=0.920 testFPR=0.0081 | default thr: FPR=0.0414 R=0.971
+[exe_allfam_s1] RandomForest       famMacroR=0.783 R=0.843 testFPR=0.0124 | default thr: FPR=0.0918 R=0.960
+[exe_allfam_s1] MLP_SVD            famMacroR=0.849 R=0.903 testFPR=0.0115 | default thr: FPR=0.0418 R=0.960
+[exe_allfam_s2] tfidf (47550, 15000) in 48s
+[exe_allfam_s2] LogisticRegression trained in 1.4s
+[exe_allfam_s2] LinearSVM trained in 3.2s
+[exe_allfam_s2] XGBoost trained in 612.2s
+[exe_allfam_s2] RandomForest trained in 19.4s
+[exe_allfam_s2] MLP_SVD trained in 24.0s
+[exe_allfam_s2] LogisticRegression famMacroR=0.781 R=0.908 testFPR=0.0051 | default thr: FPR=0.0546 R=0.982
+[exe_allfam_s2] LinearSVM          famMacroR=0.844 R=0.935 testFPR=0.0064 | default thr: FPR=0.0269 R=0.982
+[exe_allfam_s2] XGBoost            famMacroR=0.861 R=0.942 testFPR=0.0081 | default thr: FPR=0.0376 R=0.982
+[exe_allfam_s2] RandomForest       famMacroR=0.725 R=0.879 testFPR=0.0090 | default thr: FPR=0.0743 R=0.977
+[exe_allfam_s2] MLP_SVD            famMacroR=0.805 R=0.906 testFPR=0.0060 | default thr: FPR=0.0341 R=0.974
+[exe_rw_s0] tfidf (20689, 15000) in 17s
+[exe_rw_s0] LogisticRegression trained in 0.2s
+[exe_rw_s0] LinearSVM trained in 1.0s
+[exe_rw_s0] XGBoost trained in 310.4s
+[exe_rw_s0] RandomForest trained in 3.6s
+[exe_rw_s0] MLP_SVD trained in 10.7s
+[exe_rw_s0] LogisticRegression famMacroR=0.715 R=0.830 testFPR=0.0064 | default thr: FPR=0.0111 R=0.854
+[exe_rw_s0] LinearSVM          famMacroR=0.819 R=0.913 testFPR=0.0060 | default thr: FPR=0.0060 R=0.912
+[exe_rw_s0] XGBoost            famMacroR=0.790 R=0.888 testFPR=0.0090 | default thr: FPR=0.0081 R=0.883
+[exe_rw_s0] RandomForest       famMacroR=0.728 R=0.813 testFPR=0.0098 | default thr: FPR=0.0149 R=0.840
+[exe_rw_s0] MLP_SVD            famMacroR=0.819 R=0.887 testFPR=0.0085 | default thr: FPR=0.0115 R=0.901
+[exe_rw_s1] tfidf (20647, 15000) in 17s
+[exe_rw_s1] LogisticRegression trained in 0.2s
+[exe_rw_s1] LinearSVM trained in 0.9s
+[exe_rw_s1] XGBoost trained in 314.3s
+[exe_rw_s1] RandomForest trained in 4.9s
+[exe_rw_s1] MLP_SVD trained in 11.7s
+[exe_rw_s1] LogisticRegression famMacroR=0.665 R=0.861 testFPR=0.0085 | default thr: FPR=0.0137 R=0.908
+[exe_rw_s1] LinearSVM          famMacroR=0.837 R=0.940 testFPR=0.0111 | default thr: FPR=0.0090 R=0.925
+[exe_rw_s1] XGBoost            famMacroR=0.814 R=0.888 testFPR=0.0073 | default thr: FPR=0.0085 R=0.902
+[exe_rw_s1] RandomForest       famMacroR=0.666 R=0.807 testFPR=0.0068 | default thr: FPR=0.0128 R=0.896
+[exe_rw_s1] MLP_SVD            famMacroR=0.802 R=0.900 testFPR=0.0068 | default thr: FPR=0.0115 R=0.929
+[exe_rw_s2] tfidf (20631, 15000) in 19s
+[exe_rw_s2] LogisticRegression trained in 0.3s
+[exe_rw_s2] LinearSVM trained in 1.2s
+[exe_rw_s2] XGBoost trained in 295.3s
+[exe_rw_s2] RandomForest trained in 4.0s
+[exe_rw_s2] MLP_SVD trained in 17.8s
+[exe_rw_s2] LogisticRegression famMacroR=0.822 R=0.915 testFPR=0.0115 | default thr: FPR=0.0137 R=0.922
+[exe_rw_s2] LinearSVM          famMacroR=0.874 R=0.943 testFPR=0.0141 | default thr: FPR=0.0081 R=0.931
+[exe_rw_s2] XGBoost            famMacroR=0.869 R=0.916 testFPR=0.0111 | default thr: FPR=0.0094 R=0.912
+[exe_rw_s2] RandomForest       famMacroR=0.780 R=0.858 testFPR=0.0115 | default thr: FPR=0.0166 R=0.900
+[exe_rw_s2] MLP_SVD            famMacroR=0.846 R=0.920 testFPR=0.0141 | default thr: FPR=0.0171 R=0.929
+[all_allfam_s0] tfidf (58919, 15000) in 91s
+[all_allfam_s0] LogisticRegression trained in 2.1s
+[all_allfam_s0] LinearSVM trained in 3.5s
+[all_allfam_s0] XGBoost trained in 665.0s
+[all_allfam_s0] RandomForest trained in 22.2s
+[all_allfam_s0] MLP_SVD trained in 40.4s
+[all_allfam_s0] LogisticRegression famMacroR=0.837 R=0.934 testFPR=0.0086 | default thr: FPR=0.0377 R=0.972
+[all_allfam_s0] LinearSVM          famMacroR=0.919 R=0.967 testFPR=0.0102 | default thr: FPR=0.0218 R=0.976
+[all_allfam_s0] XGBoost            famMacroR=0.904 R=0.943 testFPR=0.0099 | default thr: FPR=0.0232 R=0.970
+[all_allfam_s0] RandomForest       famMacroR=0.788 R=0.878 testFPR=0.0090 | default thr: FPR=0.0497 R=0.973
+[all_allfam_s0] MLP_SVD            famMacroR=0.824 R=0.909 testFPR=0.0084 | default thr: FPR=0.0329 R=0.973
+[all_allfam_s1] tfidf (58142, 15000) in 123s
+[all_allfam_s1] LogisticRegression trained in 2.3s
+[all_allfam_s1] LinearSVM trained in 7.1s
+[all_allfam_s1] XGBoost trained in 620.4s
+[all_allfam_s1] RandomForest trained in 21.1s
+[all_allfam_s1] MLP_SVD trained in 26.7s
+[all_allfam_s1] LogisticRegression famMacroR=0.755 R=0.897 testFPR=0.0115 | default thr: FPR=0.0380 R=0.959
+[all_allfam_s1] LinearSVM          famMacroR=0.865 R=0.949 testFPR=0.0113 | default thr: FPR=0.0210 R=0.968
+[all_allfam_s1] XGBoost            famMacroR=0.844 R=0.943 testFPR=0.0141 | default thr: FPR=0.0241 R=0.964
+[all_allfam_s1] RandomForest       famMacroR=0.674 R=0.875 testFPR=0.0139 | default thr: FPR=0.0525 R=0.951
+[all_allfam_s1] MLP_SVD            famMacroR=0.746 R=0.903 testFPR=0.0099 | default thr: FPR=0.0333 R=0.953
+[all_allfam_s2] tfidf (59281, 15000) in 70s
+[all_allfam_s2] LogisticRegression trained in 2.0s
+[all_allfam_s2] LinearSVM trained in 5.1s
+[all_allfam_s2] XGBoost trained in 794.6s
+[all_allfam_s2] RandomForest trained in 26.9s
+[all_allfam_s2] MLP_SVD trained in 48.1s
+[all_allfam_s2] LogisticRegression famMacroR=0.785 R=0.904 testFPR=0.0104 | default thr: FPR=0.0331 R=0.961
+[all_allfam_s2] LinearSVM          famMacroR=0.853 R=0.934 testFPR=0.0086 | default thr: FPR=0.0194 R=0.968
+[all_allfam_s2] XGBoost            famMacroR=0.860 R=0.922 testFPR=0.0124 | default thr: FPR=0.0236 R=0.959
+[all_allfam_s2] RandomForest       famMacroR=0.719 R=0.821 testFPR=0.0086 | default thr: FPR=0.0516 R=0.959
+[all_allfam_s2] MLP_SVD            famMacroR=0.756 R=0.863 testFPR=0.0097 | default thr: FPR=0.0238 R=0.942
+[all_rw_s0] tfidf (31139, 15000) in 55s
+[all_rw_s0] LogisticRegression trained in 1.0s
+[all_rw_s0] LinearSVM trained in 2.0s
+[all_rw_s0] XGBoost trained in 328.0s
+[all_rw_s0] RandomForest trained in 5.3s
+[all_rw_s0] MLP_SVD trained in 20.3s
+[all_rw_s0] LogisticRegression famMacroR=0.792 R=0.899 testFPR=0.0135 | default thr: FPR=0.0068 R=0.865
+[all_rw_s0] LinearSVM          famMacroR=0.892 R=0.939 testFPR=0.0132 | default thr: FPR=0.0035 R=0.898
+[all_rw_s0] XGBoost            famMacroR=0.826 R=0.912 testFPR=0.0086 | default thr: FPR=0.0051 R=0.862
+[all_rw_s0] RandomForest       famMacroR=0.762 R=0.870 testFPR=0.0086 | default thr: FPR=0.0046 R=0.836
+[all_rw_s0] MLP_SVD            famMacroR=0.802 R=0.918 testFPR=0.0115 | default thr: FPR=0.0090 R=0.907
+[all_rw_s1] tfidf (31051, 15000) in 27s
+[all_rw_s1] LogisticRegression trained in 0.4s
+[all_rw_s1] LinearSVM trained in 1.9s
+[all_rw_s1] XGBoost trained in 380.7s
+[all_rw_s1] RandomForest trained in 5.2s
+[all_rw_s1] MLP_SVD trained in 18.7s
+[all_rw_s1] LogisticRegression famMacroR=0.761 R=0.863 testFPR=0.0110 | default thr: FPR=0.0082 R=0.831
+[all_rw_s1] LinearSVM          famMacroR=0.872 R=0.931 testFPR=0.0084 | default thr: FPR=0.0033 R=0.854
+[all_rw_s1] XGBoost            famMacroR=0.850 R=0.902 testFPR=0.0150 | default thr: FPR=0.0064 R=0.838
+[all_rw_s1] RandomForest       famMacroR=0.782 R=0.855 testFPR=0.0108 | default thr: FPR=0.0057 R=0.807
+[all_rw_s1] MLP_SVD            famMacroR=0.728 R=0.847 testFPR=0.0108 | default thr: FPR=0.0108 R=0.843
+[all_rw_s2] tfidf (30992, 15000) in 50s
+[all_rw_s2] LogisticRegression trained in 0.6s
+[all_rw_s2] LinearSVM trained in 2.0s
+[all_rw_s2] XGBoost trained in 318.0s
+[all_rw_s2] RandomForest trained in 5.5s
+[all_rw_s2] MLP_SVD trained in 16.6s
+[all_rw_s2] LogisticRegression famMacroR=0.763 R=0.816 testFPR=0.0095 | default thr: FPR=0.0060 R=0.782
+[all_rw_s2] LinearSVM          famMacroR=0.878 R=0.913 testFPR=0.0126 | default thr: FPR=0.0046 R=0.800
+[all_rw_s2] XGBoost            famMacroR=0.843 R=0.840 testFPR=0.0128 | default thr: FPR=0.0060 R=0.772
+[all_rw_s2] RandomForest       famMacroR=0.796 R=0.814 testFPR=0.0093 | default thr: FPR=0.0049 R=0.756
+[all_rw_s2] MLP_SVD            famMacroR=0.765 R=0.814 testFPR=0.0077 | default thr: FPR=0.0053 R=0.805

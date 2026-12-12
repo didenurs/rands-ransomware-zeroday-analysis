@@ -1,0 +1,7 @@
+file,title,sha256,label,family,proto_logit,svm_score,ensemble_score,proto_decision,svm_decision,ensemble_decision
+1_Babuk_unseen_family_detected.json,"Babuk: training never saw this family, detected",06cf663fa6a023cda386f3f2530b2d950c6baf6c1431382d91ed3aa65c59fede,1,Babuk,10.362706184387207,1.545237243080308,5.629067142630554,True,True,True
+2_Cryak_decision_rests_on_one_category.json,Cryak: one category carries the decision,48fd7657871bea538fb7afa1d6823135f7df9bdc48c96b5a33e94444cf52dd45,1,Cryak,9.968080520629883,1.5867944177537785,5.617228920773874,True,True,True
+3_Prometheus_missed_by_prototype_caught_by_ensemble.json,"Prometheus: missed by the prototype model, caught by the ensemble",b999ca69b211c89b669c18ec8543d34f203f73a1c793db6d481da5c917c3f116,1,Prometheus,2.324326753616333,1.1979939163266726,4.279110882057953,False,True,True
+4_Xorist_missed.json,Xorist: missed by all models,fa04330d160ca5c7c72acbd25728e57bdfc434ca4e3b543b73542e3ea8ddd604,1,Xorist,0.9843243956565857,-0.9792028952598755,2.0855482588679974,False,False,False
+5_benign_false_alarm.json,Benign software flagged as ransomware (false alarm),9ec905c9f99db52abc2acf7d4f5dce061c1508a64c185c40ffb04ce53f6437bc,0,,9.891674041748047,-1.1404087780323406,3.074298051281254,True,False,True
+6_benign_correct.json,"Benign software, correctly passed",84282891ad31bad0876f3e460edbceba2e1422cb9dd1545e9c02f2d4bf530ead,0,,-12.620721817016602,-0.809524586440121,0.5042358106038253,False,False,False

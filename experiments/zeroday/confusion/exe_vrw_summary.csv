@@ -1,0 +1,12 @@
+model,tp,fp,tn,fn,accuracy,precision,sample_recall,f1,fpr,family_macro_recall,auroc,seeds
+TF-IDF LogisticRegression,863.3,26.7,2316.3,164.0,0.944,0.9669,0.8377,0.8975,0.0114,0.8172,0.9811,3
+TF-IDF LinearSVM,949.7,25.3,2317.7,77.7,0.9694,0.9726,0.9195,0.9452,0.0108,0.8802,0.9912,3
+TF-IDF XGBoost,892.0,25.0,2318.0,135.3,0.953,0.9709,0.8668,0.9159,0.0107,0.8471,0.9901,3
+TF-IDF RandomForest,833.3,21.3,2321.7,194.0,0.9368,0.973,0.808,0.8827,0.0091,0.7654,0.9834,3
+TF-IDF MLP_SVD,904.0,23.3,2319.7,123.3,0.9567,0.9729,0.875,0.9214,0.01,0.8381,0.9883,3
+"Prototype family-out (k=4, 64 tokens + NUM, guideline)",927.7,32.0,2311.0,99.7,0.9606,0.9666,0.8921,0.9275,0.0137,0.8589,0.9841,3
+"Prototype family-in (k=4, 64 tokens + NUM, guideline)",927.7,28.0,2315.0,99.7,0.9618,0.9695,0.8931,0.9295,0.012,0.8737,0.9836,3
+"Prototype family-out, no ranking loss (k=4, 64 tokens + NUM, guideline)",926.0,31.7,2311.3,101.3,0.9605,0.9671,0.8926,0.9281,0.0135,0.872,0.9847,3
+"Deep, linear head (64 tokens + NUM, guideline)",927.0,32.3,2310.7,100.3,0.9603,0.9677,0.89,0.9265,0.0138,0.8551,0.9826,3
+"Ensemble: deep linear head (64 tokens + NUM, guideline) + LinearSVM",953.0,29.0,2314.0,74.3,0.9692,0.9713,0.9195,0.9444,0.0124,0.89,0.9919,3
+"Ensemble: prototype family-out (k=4, 64 tokens + NUM, guideline) + LinearSVM",967.3,29.7,2313.3,60.0,0.9733,0.9692,0.9362,0.9523,0.0127,0.9089,0.9922,3

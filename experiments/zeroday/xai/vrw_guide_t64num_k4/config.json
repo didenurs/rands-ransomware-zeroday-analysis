@@ -1,0 +1,11 @@
+{
+ "run": "vrw_guide_t64num_k4",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "max_k": 3,
+ "random_draws": 5,
+ "threads": 4
+}

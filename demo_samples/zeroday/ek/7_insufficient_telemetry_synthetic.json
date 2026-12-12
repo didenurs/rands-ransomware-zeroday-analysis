@@ -1,0 +1,20 @@
+{
+ "accessed_registry_keys": [],
+ "created_registry_keys": [],
+ "accessed_files": [],
+ "created_files": [],
+ "deleted_files": [],
+ "changed_files": [],
+ "network_traffic_ips": [],
+ "network_dns_lookups": [],
+ "created_process": [
+  "${SamplePath}\\sample.exe"
+ ],
+ "killed_process": [],
+ "processes_tree": [],
+ "accessed_mutexes": [],
+ "created_mutexes": [],
+ "loaded_modules": [],
+ "executed_commands": [],
+ "critical_api_calls": []
+}

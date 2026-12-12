@@ -1,0 +1,41 @@
+seed 0 done
+seed 1 done
+seed 2 done
+                                mean_drop_mean  mean_drop_std  flip_rate_mean
+group method                 k                                               
+TP    occlusion              1           1.232          0.310           0.120
+                             2           2.285          0.515           0.237
+                             3           3.150          0.652           0.351
+      occlusion-minus-random 1           0.790          0.271           1.000
+                             2           1.396          0.432           1.000
+                             3           1.817          0.518           0.998
+      random                 1           0.442          0.057           0.026
+                             2           0.889          0.119           0.049
+                             3           1.333          0.172           0.077
+FP    occlusion              1           2.878          0.961           0.669
+                             2           4.645          1.316           0.889
+                             3           5.576          1.393           0.930
+      occlusion-minus-random 1           2.506          0.940           1.000
+                             2           3.775          1.028           1.000
+                             3           4.111          0.813           1.000
+      random                 1           0.372          0.123           0.216
+                             2           0.870          0.307           0.307
+                             3           1.466          0.651           0.449
+                        present_rate  mean_drop  top1_rate  mean_contribution
+category                                                                     
+loaded_modules                 0.953      0.811      0.289                NaN
+network_dns_lookups            0.836      0.726      0.315                NaN
+created_registry_keys          0.883      0.614      0.074                NaN
+created_files                  0.926      0.498      0.041                NaN
+executed_commands              0.930      0.474      0.130                NaN
+accessed_files                 0.979      0.463      0.031                NaN
+changed_files                  0.238      0.462      0.004                NaN
+processes_tree                 0.968      0.421      0.018                NaN
+created_process                0.939      0.414      0.012                NaN
+network_traffic_ips            0.874      0.397      0.002                NaN
+created_mutexes                0.832      0.389      0.007                NaN
+critical_api_calls             0.748      0.377      0.014                NaN
+accessed_mutexes               0.580      0.375      0.046                NaN
+killed_process                 0.945      0.277      0.002                NaN
+deleted_files                  0.837      0.238      0.009                NaN
+accessed_registry_keys         0.940     -0.012      0.007                NaN

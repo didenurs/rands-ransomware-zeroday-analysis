@@ -1,0 +1,746 @@
+{
+  "target_fpr": 0.01,
+  "test": {
+    "threshold": 1.66631019115448,
+    "family_macro_recall": 0.8056267917007465,
+    "family_macro_recall_ci": [
+      0.73,
+      0.8789
+    ],
+    "family_macro_recall_min10": 0.7905662521440396,
+    "family_macro_recall_min10_ci": [
+      0.6372,
+      0.9048
+    ],
+    "sample_recall": 0.8662486938349008,
+    "sample_recall_ci": [
+      0.7792,
+      0.9132
+    ],
+    "fpr": 0.010670081092616303,
+    "fpr_ci": [
+      0.0068,
+      0.0149
+    ],
+    "false_positives": 25,
+    "tp": 829,
+    "fp": 25,
+    "tn": 2318,
+    "fn": 128,
+    "accuracy": 0.9536363636363636,
+    "precision": 0.9707259953161592,
+    "f1": 0.9155162893429045,
+    "auroc": 0.9867459084643065,
+    "auprc": 0.9775966149355547,
+    "oracle_recall_at_target_fpr": 0.8631138975966562,
+    "n_ransomware": 957,
+    "n_benign": 2343,
+    "n_families": 61,
+    "n_families_min10": 13,
+    "families_fully_missed": 4
+  },
+  "val": {
+    "threshold": 1.66631019115448,
+    "family_macro_recall": 0.885605893739349,
+    "family_macro_recall_ci": [
+      0.8332,
+      0.9359
+    ],
+    "family_macro_recall_min10": 0.8349616957020067,
+    "family_macro_recall_min10_ci": [
+      0.7344,
+      0.9179
+    ],
+    "sample_recall": 0.8742977528089888,
+    "sample_recall_ci": [
+      0.735,
+      0.9468
+    ],
+    "fpr": 0.009816474605207,
+    "fpr_ci": [
+      0.006,
+      0.0141
+    ],
+    "false_positives": 23,
+    "tp": 1245,
+    "fp": 23,
+    "tn": 2320,
+    "fn": 179,
+    "accuracy": 0.9463764268648792,
+    "precision": 0.9818611987381703,
+    "f1": 0.9249628528974742,
+    "auroc": 0.98480772274094,
+    "auprc": 0.9818171827362003,
+    "oracle_recall_at_target_fpr": 0.8742977528089888,
+    "n_ransomware": 1424,
+    "n_benign": 2343,
+    "n_families": 51,
+    "n_families_min10": 20,
+    "families_fully_missed": 0
+  },
+  "test_per_family": [
+    {
+      "family": "Babuk",
+      "samples": 173,
+      "detected": 167,
+      "recall": 0.9653179190751445
+    },
+    {
+      "family": "Cerber",
+      "samples": 148,
+      "detected": 131,
+      "recall": 0.8851351351351351
+    },
+    {
+      "family": "Conti",
+      "samples": 106,
+      "detected": 104,
+      "recall": 0.9811320754716981
+    },
+    {
+      "family": "Medusa",
+      "samples": 80,
+      "detected": 67,
+      "recall": 0.8375
+    },
+    {
+      "family": "GlobeImposter",
+      "samples": 51,
+      "detected": 48,
+      "recall": 0.9411764705882353
+    },
+    {
+      "family": "BlackCat",
+      "samples": 43,
+      "detected": 30,
+      "recall": 0.6976744186046512
+    },
+    {
+      "family": "Chaos",
+      "samples": 43,
+      "detected": 41,
+      "recall": 0.9534883720930233
+    },
+    {
+      "family": "Avaddon",
+      "samples": 37,
+      "detected": 35,
+      "recall": 0.9459459459459459
+    },
+    {
+      "family": "Makop",
+      "samples": 31,
+      "detected": 27,
+      "recall": 0.8709677419354839
+    },
+    {
+      "family": "Viking",
+      "samples": 26,
+      "detected": 19,
+      "recall": 0.7307692307692307
+    },
+    {
+      "family": "Thanos",
+      "samples": 21,
+      "detected": 20,
+      "recall": 0.9523809523809523
+    },
+    {
+      "family": "Qilin",
+      "samples": 18,
+      "detected": 8,
+      "recall": 0.4444444444444444
+    },
+    {
+      "family": "Cactus",
+      "samples": 14,
+      "detected": 1,
+      "recall": 0.07142857142857142
+    },
+    {
+      "family": "MBRLock",
+      "samples": 9,
+      "detected": 4,
+      "recall": 0.4444444444444444
+    },
+    {
+      "family": "Birele",
+      "samples": 8,
+      "detected": 4,
+      "recall": 0.5
+    },
+    {
+      "family": "CTBlocker",
+      "samples": 8,
+      "detected": 7,
+      "recall": 0.875
+    },
+    {
+      "family": "MountLocker",
+      "samples": 8,
+      "detected": 7,
+      "recall": 0.875
+    },
+    {
+      "family": "Ouroboros",
+      "samples": 8,
+      "detected": 8,
+      "recall": 1.0
+    },
+    {
+      "family": "Maze",
+      "samples": 7,
+      "detected": 7,
+      "recall": 1.0
+    },
+    {
+      "family": "Rapid",
+      "samples": 7,
+      "detected": 4,
+      "recall": 0.5714285714285714
+    },
+    {
+      "family": "Rook",
+      "samples": 7,
+      "detected": 7,
+      "recall": 1.0
+    },
+    {
+      "family": "Trigona",
+      "samples": 7,
+      "detected": 7,
+      "recall": 1.0
+    },
+    {
+      "family": "BlackHole",
+      "samples": 6,
+      "detected": 2,
+      "recall": 0.3333333333333333
+    },
+    {
+      "family": "Redeemer",
+      "samples": 6,
+      "detected": 4,
+      "recall": 0.6666666666666666
+    },
+    {
+      "family": "Sage",
+      "samples": 6,
+      "detected": 6,
+      "recall": 1.0
+    },
+    {
+      "family": "Zerber",
+      "samples": 6,
+      "detected": 6,
+      "recall": 1.0
+    },
+    {
+      "family": "CriLock",
+      "samples": 5,
+      "detected": 2,
+      "recall": 0.4
+    },
+    {
+      "family": "FileCrypt",
+      "samples": 5,
+      "detected": 3,
+      "recall": 0.6
+    },
+    {
+      "family": "Matrix",
+      "samples": 5,
+      "detected": 3,
+      "recall": 0.6
+    },
+    {
+      "family": "AstraLocker",
+      "samples": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    {
+      "family": "Fantom",
+      "samples": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    {
+      "family": "Pay2Key",
+      "samples": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    {
+      "family": "Vohuk",
+      "samples": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    {
+      "family": "AesCrypt",
+      "samples": 3,
+      "detected": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "family": "Alpha",
+      "samples": 3,
+      "detected": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "family": "EyeDocx",
+      "samples": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    {
+      "family": "LockCrypt",
+      "samples": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    {
+      "family": "RansomHub",
+      "samples": 3,
+      "detected": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "family": "Amnesia",
+      "samples": 2,
+      "detected": 2,
+      "recall": 1.0
+    },
+    {
+      "family": "Chimera",
+      "samples": 2,
+      "detected": 0,
+      "recall": 0.0
+    },
+    {
+      "family": "Cyclops",
+      "samples": 2,
+      "detected": 2,
+      "recall": 1.0
+    },
+    {
+      "family": "GoldenEye",
+      "samples": 2,
+      "detected": 2,
+      "recall": 1.0
+    },
+    {
+      "family": "Apocalypse",
+      "samples": 1,
+      "detected": 0,
+      "recall": 0.0
+    },
+    {
+      "family": "Bisamware",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "Colossus",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "Corona",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "DarkPower",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "Defray",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "Fury",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "LooCipher",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "Maoloa",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "PassLock",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "PhoenixLocker",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "RTM Locker",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "Radamant",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "Ransom32",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "RegretLocker",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "Seftad",
+      "samples": 1,
+      "detected": 0,
+      "recall": 0.0
+    },
+    {
+      "family": "Tear",
+      "samples": 1,
+      "detected": 0,
+      "recall": 0.0
+    },
+    {
+      "family": "Ymir",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    {
+      "family": "ZeroLock",
+      "samples": 1,
+      "detected": 1,
+      "recall": 1.0
+    }
+  ],
+  "best_epoch": 8,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.6875188435117404,
+      "val_family_macro_recall": 0.5534853488025611,
+      "val_sample_recall": 0.6362359550561798,
+      "val_auroc": 0.9265322955780306,
+      "train_s": 30.2,
+      "eval_s": 1.8
+    },
+    {
+      "epoch": 2,
+      "loss": 0.4951179559032122,
+      "val_family_macro_recall": 0.6903811892252767,
+      "val_sample_recall": 0.7436797752808989,
+      "val_auroc": 0.9425257280831739,
+      "train_s": 30.8,
+      "eval_s": 1.9
+    },
+    {
+      "epoch": 3,
+      "loss": 0.33020604799191156,
+      "val_family_macro_recall": 0.7694595774427577,
+      "val_sample_recall": 0.7731741573033708,
+      "val_auroc": 0.9682936742004633,
+      "train_s": 28.2,
+      "eval_s": 1.7
+    },
+    {
+      "epoch": 4,
+      "loss": 0.1817355221758286,
+      "val_family_macro_recall": 0.8141132453752175,
+      "val_sample_recall": 0.8117977528089888,
+      "val_auroc": 0.9809005548442168,
+      "train_s": 29.0,
+      "eval_s": 1.8
+    },
+    {
+      "epoch": 5,
+      "loss": 0.119862126527975,
+      "val_family_macro_recall": 0.8494658909341731,
+      "val_sample_recall": 0.8588483146067416,
+      "val_auroc": 0.9839370321349274,
+      "train_s": 38.2,
+      "eval_s": 2.4
+    },
+    {
+      "epoch": 6,
+      "loss": 0.10774286726179222,
+      "val_family_macro_recall": 0.857035451180439,
+      "val_sample_recall": 0.8553370786516854,
+      "val_auroc": 0.9823317244289707,
+      "train_s": 38.6,
+      "eval_s": 2.1
+    },
+    {
+      "epoch": 7,
+      "loss": 0.08866062823993465,
+      "val_family_macro_recall": 0.8515684341865222,
+      "val_sample_recall": 0.8735955056179775,
+      "val_auroc": 0.9834248082982062,
+      "train_s": 36.9,
+      "eval_s": 1.8
+    },
+    {
+      "epoch": 8,
+      "loss": 0.06354790806459884,
+      "val_family_macro_recall": 0.885605893739349,
+      "val_sample_recall": 0.8742977528089888,
+      "val_auroc": 0.98480772274094,
+      "train_s": 36.8,
+      "eval_s": 1.9
+    },
+    {
+      "epoch": 9,
+      "loss": 0.059211058223930496,
+      "val_family_macro_recall": 0.8685621463376112,
+      "val_sample_recall": 0.8806179775280899,
+      "val_auroc": 0.9845847300349595,
+      "train_s": 34.9,
+      "eval_s": 1.9
+    },
+    {
+      "epoch": 10,
+      "loss": 0.03663195890258066,
+      "val_family_macro_recall": 0.8629209641008438,
+      "val_sample_recall": 0.8778089887640449,
+      "val_auroc": 0.9842175713456769,
+      "train_s": 37.4,
+      "eval_s": 2.9
+    },
+    {
+      "epoch": 11,
+      "loss": 0.04171011049669081,
+      "val_family_macro_recall": 0.8777600264024403,
+      "val_sample_recall": 0.8588483146067416,
+      "val_auroc": 0.9842883055911226,
+      "train_s": 37.9,
+      "eval_s": 2.0
+    },
+    {
+      "epoch": 12,
+      "loss": 0.035710956675272125,
+      "val_family_macro_recall": 0.8741604920235942,
+      "val_sample_recall": 0.886938202247191,
+      "val_auroc": 0.9847315935106725,
+      "train_s": 40.8,
+      "eval_s": 1.9
+    },
+    {
+      "epoch": 13,
+      "loss": 0.025750079937279225,
+      "val_family_macro_recall": 0.8751029757969656,
+      "val_sample_recall": 0.9058988764044944,
+      "val_auroc": 0.983823437732284,
+      "train_s": 31.1,
+      "eval_s": 1.9
+    },
+    {
+      "epoch": 14,
+      "loss": 0.029299161482776982,
+      "val_family_macro_recall": 0.8792557361441503,
+      "val_sample_recall": 0.8946629213483146,
+      "val_auroc": 0.9852698931073672,
+      "train_s": 31.9,
+      "eval_s": 2.0
+    },
+    {
+      "epoch": 15,
+      "loss": 0.03149183710726599,
+      "val_family_macro_recall": 0.8847693421028718,
+      "val_sample_recall": 0.9009831460674157,
+      "val_auroc": 0.9818509713370451,
+      "train_s": 35.9,
+      "eval_s": 2.2
+    },
+    {
+      "epoch": 16,
+      "loss": 0.017207165813306346,
+      "val_family_macro_recall": 0.8696946025696005,
+      "val_sample_recall": 0.8841292134831461,
+      "val_auroc": 0.9841726131388261,
+      "train_s": 36.0,
+      "eval_s": 2.0
+    },
+    {
+      "epoch": 17,
+      "loss": 0.011141458988762072,
+      "val_family_macro_recall": 0.873388349501823,
+      "val_sample_recall": 0.8974719101123596,
+      "val_auroc": 0.9850451020731129,
+      "train_s": 31.3,
+      "eval_s": 2.2
+    },
+    {
+      "epoch": 18,
+      "loss": 0.014556208978683571,
+      "val_family_macro_recall": 0.8822566285498251,
+      "val_sample_recall": 0.8967696629213483,
+      "val_auroc": 0.9825613110052894,
+      "train_s": 34.7,
+      "eval_s": 1.7
+    },
+    {
+      "epoch": 19,
+      "loss": 0.014390801657585446,
+      "val_family_macro_recall": 0.8757623857798611,
+      "val_sample_recall": 0.9009831460674157,
+      "val_auroc": 0.9832512696197614,
+      "train_s": 38.2,
+      "eval_s": 2.5
+    },
+    {
+      "epoch": 20,
+      "loss": 0.01202566185853963,
+      "val_family_macro_recall": 0.8737145604214106,
+      "val_sample_recall": 0.8946629213483146,
+      "val_auroc": 0.9846791422693465,
+      "train_s": 37.6,
+      "eval_s": 1.9
+    },
+    {
+      "epoch": 21,
+      "loss": 0.009866689247792238,
+      "val_family_macro_recall": 0.8709780066124423,
+      "val_sample_recall": 0.8890449438202247,
+      "val_auroc": 0.9844792281095494,
+      "train_s": 29.4,
+      "eval_s": 1.7
+    },
+    {
+      "epoch": 22,
+      "loss": 0.012568327832680855,
+      "val_family_macro_recall": 0.8720355113449964,
+      "val_sample_recall": 0.8967696629213483,
+      "val_auroc": 0.9851347187654357,
+      "train_s": 30.1,
+      "eval_s": 1.6
+    },
+    {
+      "epoch": 23,
+      "loss": 0.006703143776394427,
+      "val_family_macro_recall": 0.8760249734996739,
+      "val_sample_recall": 0.9037921348314607,
+      "val_auroc": 0.985005538851084,
+      "train_s": 27.3,
+      "eval_s": 1.6
+    },
+    {
+      "epoch": 24,
+      "loss": 0.011307043040384693,
+      "val_family_macro_recall": 0.87168586500687,
+      "val_sample_recall": 0.8953651685393258,
+      "val_auroc": 0.985199158861922,
+      "train_s": 27.6,
+      "eval_s": 1.7
+    },
+    {
+      "epoch": 25,
+      "loss": 0.00989611477428601,
+      "val_family_macro_recall": 0.8722419027090221,
+      "val_sample_recall": 0.8974719101123596,
+      "val_auroc": 0.9851604948040301,
+      "train_s": 29.4,
+      "eval_s": 1.6
+    },
+    {
+      "epoch": 26,
+      "loss": 0.011364684439953029,
+      "val_family_macro_recall": 0.8686315121631998,
+      "val_sample_recall": 0.8890449438202247,
+      "val_auroc": 0.985003440801431,
+      "train_s": 28.1,
+      "eval_s": 1.7
+    },
+    {
+      "epoch": 27,
+      "loss": 0.010057923482842549,
+      "val_family_macro_recall": 0.8674486503215769,
+      "val_sample_recall": 0.8834269662921348,
+      "val_auroc": 0.9845247857591582,
+      "train_s": 28.9,
+      "eval_s": 1.8
+    },
+    {
+      "epoch": 28,
+      "loss": 0.013873334027448437,
+      "val_family_macro_recall": 0.8672720030861062,
+      "val_sample_recall": 0.8827247191011236,
+      "val_auroc": 0.9845778364432425,
+      "train_s": 27.7,
+      "eval_s": 1.8
+    },
+    {
+      "epoch": 29,
+      "loss": 0.016242928371502784,
+      "val_family_macro_recall": 0.8672720030861062,
+      "val_sample_recall": 0.8827247191011236,
+      "val_auroc": 0.9845685450804931,
+      "train_s": 28.2,
+      "eval_s": 1.6
+    },
+    {
+      "epoch": 30,
+      "loss": 0.012552415485333767,
+      "val_family_macro_recall": 0.867236609867447,
+      "val_sample_recall": 0.8820224719101124,
+      "val_auroc": 0.9845796347715164,
+      "train_s": 28.0,
+      "eval_s": 1.8
+    }
+  ],
+  "config": {
+    "split": "exe_rw",
+    "split_seed": "0",
+    "dataset": "dataset_t64num",
+    "out": "experiments\\zeroday\\proto\\rw_guide_t64num_k4_s0",
+    "head": "proto",
+    "mode": "family-out",
+    "smoke": "False",
+    "epochs": "30",
+    "episodes": "60",
+    "shots": "8",
+    "support_families": "24",
+    "query_families": "8",
+    "prototypes": "4",
+    "bank_per_family": "32",
+    "width": "64",
+    "hard_negatives": "8",
+    "seed": "0",
+    "threads": "4",
+    "lr": "0.001",
+    "fpr": "0.01",
+    "margin": "1.0",
+    "rank_weight": "0.25"
+  }
+}

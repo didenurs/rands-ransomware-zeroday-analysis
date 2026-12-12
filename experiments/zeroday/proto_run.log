@@ -1,0 +1,164 @@
+=== proto_out seed 0 15:54
+train: 297 families, 36667 ransomware, 10931 benign | val 9516 | test 9150
+{"epoch": 1, "loss": 0.6703079844514529, "val_family_macro_recall": 0.4389451662095152, "val_sample_recall": 0.46410149170500486, "val_auroc": 0.9350682798912957, "train_s": 14.9, "eval_s": 2.8}
+{"epoch": 2, "loss": 0.5498677621285121, "val_family_macro_recall": 0.5353848823747708, "val_sample_recall": 0.685069008782936, "val_auroc": 0.9695981676913693, "train_s": 18.3, "eval_s": 2.1}
+{"epoch": 3, "loss": 0.43951767683029175, "val_family_macro_recall": 0.6150689682222635, "val_sample_recall": 0.7631395510943817, "val_auroc": 0.9769918957364837, "train_s": 19.0, "eval_s": 2.6}
+{"epoch": 4, "loss": 0.3088680014014244, "val_family_macro_recall": 0.6851426666005964, "val_sample_recall": 0.79436776801896, "val_auroc": 0.9848393216392933, "train_s": 19.1, "eval_s": 2.5}
+{"epoch": 5, "loss": 0.23628178207824627, "val_family_macro_recall": 0.7538578547247541, "val_sample_recall": 0.8670012547051443, "val_auroc": 0.9892504250925797, "train_s": 17.5, "eval_s": 2.7}
+{"epoch": 6, "loss": 0.20297554830710093, "val_family_macro_recall": 0.8125464829950182, "val_sample_recall": 0.9091035828802454, "val_auroc": 0.9920512730345378, "train_s": 16.6, "eval_s": 2.1}
+{"epoch": 7, "loss": 0.18819851266841095, "val_family_macro_recall": 0.8103916501761331, "val_sample_recall": 0.9212323992750593, "val_auroc": 0.9932761084969188, "train_s": 16.6, "eval_s": 2.1}
+{"epoch": 8, "loss": 0.1646919803073009, "val_family_macro_recall": 0.815520138171718, "val_sample_recall": 0.9220688693712533, "val_auroc": 0.9934802576575421, "train_s": 16.6, "eval_s": 2.1}
+{"epoch": 9, "loss": 0.1394164241850376, "val_family_macro_recall": 0.8339992433566066, "val_sample_recall": 0.9234629861982434, "val_auroc": 0.9936672704269501, "train_s": 17.1, "eval_s": 2.2}
+{"epoch": 10, "loss": 0.11435131162094574, "val_family_macro_recall": 0.8241968103321595, "val_sample_recall": 0.931409452112087, "val_auroc": 0.9941109125550782, "train_s": 16.4, "eval_s": 2.2}
+{"epoch": 11, "loss": 0.11337037576983372, "val_family_macro_recall": 0.8285695491715589, "val_sample_recall": 0.930015335285097, "val_auroc": 0.9941146611406564, "train_s": 17.4, "eval_s": 2.3}
+{"epoch": 12, "loss": 0.10523794681454698, "val_family_macro_recall": 0.82639632166641, "val_sample_recall": 0.9298759236023979, "val_auroc": 0.9942048056986117, "train_s": 17.7, "eval_s": 2.2}
+{"epoch": 13, "loss": 0.10909139302093536, "val_family_macro_recall": 0.8296556059913119, "val_sample_recall": 0.9326641572563781, "val_auroc": 0.9940089272268041, "train_s": 19.3, "eval_s": 2.9}
+{"epoch": 14, "loss": 0.12005423915882905, "val_family_macro_recall": 0.8245407792994655, "val_sample_recall": 0.9302941586504949, "val_auroc": 0.9943917589666613, "train_s": 21.2, "eval_s": 3.2}
+{"epoch": 15, "loss": 0.11455223708956813, "val_family_macro_recall": 0.8288450723358343, "val_sample_recall": 0.9326641572563781, "val_auroc": 0.9943995536446099, "train_s": 22.6, "eval_s": 3.0}
+TEST best_epoch=9 family_macro_recall=0.872 [0.8275, 0.9137] sample_recall=0.887 fpr=0.0102 auroc=0.9910
+=== proto_in seed 0 15:59
+train: 297 families, 36667 ransomware, 10931 benign | val 9516 | test 9150
+{"epoch": 1, "loss": 0.6661859974265099, "val_family_macro_recall": 0.4208874071385254, "val_sample_recall": 0.4366373902132999, "val_auroc": 0.9073467160218535, "train_s": 21.8, "eval_s": 2.4}
+{"epoch": 2, "loss": 0.5726915443936984, "val_family_macro_recall": 0.5290008875304067, "val_sample_recall": 0.6313955109438171, "val_auroc": 0.9427010248930479, "train_s": 19.1, "eval_s": 3.0}
+{"epoch": 3, "loss": 0.4299293980002403, "val_family_macro_recall": 0.6029390112562154, "val_sample_recall": 0.7479436776801895, "val_auroc": 0.9789437485463073, "train_s": 21.2, "eval_s": 2.9}
+{"epoch": 4, "loss": 0.3123487311104933, "val_family_macro_recall": 0.7240920241724117, "val_sample_recall": 0.8778753659556671, "val_auroc": 0.9895355556019666, "train_s": 20.1, "eval_s": 3.2}
+{"epoch": 5, "loss": 0.25504916223386925, "val_family_macro_recall": 0.7878572705606941, "val_sample_recall": 0.9150982852363028, "val_auroc": 0.9923278353483171, "train_s": 20.8, "eval_s": 2.6}
+{"epoch": 6, "loss": 0.18403746833403906, "val_family_macro_recall": 0.828350286448795, "val_sample_recall": 0.9273665133138157, "val_auroc": 0.9929497435461702, "train_s": 19.8, "eval_s": 3.1}
+{"epoch": 7, "loss": 0.14757940464963515, "val_family_macro_recall": 0.8390153249223105, "val_sample_recall": 0.931827687160184, "val_auroc": 0.9922534288996552, "train_s": 19.0, "eval_s": 2.4}
+{"epoch": 8, "loss": 0.13626772022495667, "val_family_macro_recall": 0.855040573046717, "val_sample_recall": 0.9431200334588038, "val_auroc": 0.9940981792643835, "train_s": 18.2, "eval_s": 2.3}
+{"epoch": 9, "loss": 0.12405846510082483, "val_family_macro_recall": 0.8535455742560989, "val_sample_recall": 0.9396347413913286, "val_auroc": 0.994113947124356, "train_s": 17.9, "eval_s": 2.6}
+{"epoch": 10, "loss": 0.11778761375074585, "val_family_macro_recall": 0.8731001608469209, "val_sample_recall": 0.9408894465356197, "val_auroc": 0.9945102856725667, "train_s": 18.9, "eval_s": 2.4}
+{"epoch": 11, "loss": 0.1098855974463125, "val_family_macro_recall": 0.8664064309515124, "val_sample_recall": 0.9385194479297365, "val_auroc": 0.9937248677418681, "train_s": 18.6, "eval_s": 2.3}
+{"epoch": 12, "loss": 0.09629337900939088, "val_family_macro_recall": 0.846843145218401, "val_sample_recall": 0.9368465077373483, "val_auroc": 0.9945671094698256, "train_s": 18.5, "eval_s": 2.5}
+{"epoch": 13, "loss": 0.0907613824121654, "val_family_macro_recall": 0.8626117368294901, "val_sample_recall": 0.9368465077373483, "val_auroc": 0.9944992184199068, "train_s": 21.0, "eval_s": 2.4}
+{"epoch": 14, "loss": 0.10022035419630508, "val_family_macro_recall": 0.868223889162882, "val_sample_recall": 0.9368465077373483, "val_auroc": 0.9945004084470747, "train_s": 20.1, "eval_s": 2.5}
+{"epoch": 15, "loss": 0.11541229503539702, "val_family_macro_recall": 0.8666955388025102, "val_sample_recall": 0.9348947441795622, "val_auroc": 0.9945088576399654, "train_s": 21.1, "eval_s": 2.7}
+TEST best_epoch=10 family_macro_recall=0.889 [0.8492, 0.927] sample_recall=0.906 fpr=0.0111 auroc=0.9912
+=== linear seed 0 16:05
+train: 297 families, 36667 ransomware, 10931 benign | val 9516 | test 9150
+{"epoch": 1, "loss": 0.7942755947510401, "val_family_macro_recall": 0.4628351488013471, "val_sample_recall": 0.4862679492541475, "val_auroc": 0.9454371948584401, "train_s": 14.8, "eval_s": 1.3}
+{"epoch": 2, "loss": 0.540764120221138, "val_family_macro_recall": 0.6478252232027211, "val_sample_recall": 0.7663460197964589, "val_auroc": 0.9825818103514394, "train_s": 14.2, "eval_s": 1.5}
+Traceback (most recent call last):
+  File "C:\Users\diden\Projects\RISS_Graph_Project\src\zeroday\proto.py", line 291, in <module>
+    main()
+  File "C:\Users\diden\Projects\RISS_Graph_Project\src\zeroday\proto.py", line 287, in main
+    train(args)
+  File "C:\Users\diden\Projects\RISS_Graph_Project\src\zeroday\proto.py", line 244, in train
+    torch.save({"model": model.state_dict(), "bank": bank, "threshold": thr, "epoch": epoch,
+  File "C:\Users\diden\Projects\RISS_Graph_Project\venv\Lib\site-packages\torch\serialization.py", line 1002, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\diden\Projects\RISS_Graph_Project\venv\Lib\site-packages\torch\serialization.py", line 864, in _open_zipfile_writer
+    return container(name_or_buffer)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\diden\Projects\RISS_Graph_Project\venv\Lib\site-packages\torch\serialization.py", line 828, in __init__
+    torch._C.PyTorchFileWriter(
+RuntimeError: [enforce fail at inline_container.cc:745] . open file failed with error code: 1224
+=== proto_out seed 1 16:06
+train: 303 families, 37037 ransomware, 10931 benign | val 8711 | test 9585
+{"epoch": 1, "loss": 0.7280201956629753, "val_family_macro_recall": 0.39152063428036765, "val_sample_recall": 0.45037688442211055, "val_auroc": 0.9108972827753793, "train_s": 19.7, "eval_s": 2.5}
+{"epoch": 2, "loss": 0.5745906462272008, "val_family_macro_recall": 0.5656487180284208, "val_sample_recall": 0.6592336683417085, "val_auroc": 0.9676414040432637, "train_s": 19.3, "eval_s": 2.4}
+{"epoch": 3, "loss": 0.416101998090744, "val_family_macro_recall": 0.6511175682466747, "val_sample_recall": 0.7174937185929648, "val_auroc": 0.9759903068479401, "train_s": 20.3, "eval_s": 2.6}
+{"epoch": 4, "loss": 0.33791960154970485, "val_family_macro_recall": 0.6857328801535422, "val_sample_recall": 0.7751256281407035, "val_auroc": 0.9818750710445098, "train_s": 23.6, "eval_s": 2.8}
+{"epoch": 5, "loss": 0.25221871907512344, "val_family_macro_recall": 0.7806255838729936, "val_sample_recall": 0.8313442211055276, "val_auroc": 0.9853315875150399, "train_s": 25.8, "eval_s": 4.6}
+{"epoch": 6, "loss": 0.21749910625318686, "val_family_macro_recall": 0.8176542093650646, "val_sample_recall": 0.8803391959798995, "val_auroc": 0.9883718903952112, "train_s": 22.1, "eval_s": 2.6}
+{"epoch": 7, "loss": 0.1836026046425104, "val_family_macro_recall": 0.7975848646199762, "val_sample_recall": 0.8519158291457286, "val_auroc": 0.9883907238926172, "train_s": 20.4, "eval_s": 2.5}
+{"epoch": 8, "loss": 0.15074047520756723, "val_family_macro_recall": 0.8144984888100264, "val_sample_recall": 0.8787688442211056, "val_auroc": 0.9907095898828329, "train_s": 21.0, "eval_s": 2.5}
+{"epoch": 9, "loss": 0.14034319253017505, "val_family_macro_recall": 0.8274989931485373, "val_sample_recall": 0.8902324120603015, "val_auroc": 0.9910900801489309, "train_s": 20.1, "eval_s": 2.6}
+{"epoch": 10, "loss": 0.12903469670563936, "val_family_macro_recall": 0.8166068292360393, "val_sample_recall": 0.8814384422110553, "val_auroc": 0.9912142739948141, "train_s": 22.6, "eval_s": 6.8}
+{"epoch": 11, "loss": 0.09409316691259544, "val_family_macro_recall": 0.8350853445620476, "val_sample_recall": 0.8894472361809045, "val_auroc": 0.9910969165074197, "train_s": 25.1, "eval_s": 2.5}
+{"epoch": 12, "loss": 0.11997345350682735, "val_family_macro_recall": 0.8220734327528932, "val_sample_recall": 0.8885050251256281, "val_auroc": 0.9917741181365641, "train_s": 18.4, "eval_s": 2.6}
+{"epoch": 13, "loss": 0.09904179704996446, "val_family_macro_recall": 0.8108410286763863, "val_sample_recall": 0.8877198492462312, "val_auroc": 0.991983632417315, "train_s": 18.4, "eval_s": 2.5}
+{"epoch": 14, "loss": 0.11046481567124526, "val_family_macro_recall": 0.8120698672767144, "val_sample_recall": 0.8896042713567839, "val_auroc": 0.9919310192661988, "train_s": 22.4, "eval_s": 2.8}
+{"epoch": 15, "loss": 0.10477218081553777, "val_family_macro_recall": 0.8126971175443766, "val_sample_recall": 0.8883479899497487, "val_auroc": 0.9918919447858155, "train_s": 25.4, "eval_s": 2.5}
+TEST best_epoch=11 family_macro_recall=0.863 [0.821, 0.9045] sample_recall=0.859 fpr=0.0055 auroc=0.9900
+=== proto_in seed 1 16:12
+train: 303 families, 37037 ransomware, 10931 benign | val 8711 | test 9585
+{"epoch": 1, "loss": 0.6608722334106764, "val_family_macro_recall": 0.41836549362034015, "val_sample_recall": 0.5015703517587939, "val_auroc": 0.9264301259820227, "train_s": 17.0, "eval_s": 2.4}
+{"epoch": 2, "loss": 0.520184780160586, "val_family_macro_recall": 0.6054773876922293, "val_sample_recall": 0.6695979899497487, "val_auroc": 0.9608068551785819, "train_s": 18.2, "eval_s": 2.6}
+{"epoch": 3, "loss": 0.4131866159538428, "val_family_macro_recall": 0.7023184357249631, "val_sample_recall": 0.7663316582914573, "val_auroc": 0.9755133032855271, "train_s": 18.1, "eval_s": 2.4}
+{"epoch": 4, "loss": 0.3296545242269834, "val_family_macro_recall": 0.7150663221439311, "val_sample_recall": 0.8150125628140703, "val_auroc": 0.9830050138657438, "train_s": 18.0, "eval_s": 2.4}
+{"epoch": 5, "loss": 0.26716705337166785, "val_family_macro_recall": 0.767175503351167, "val_sample_recall": 0.8385678391959799, "val_auroc": 0.9849023714389274, "train_s": 18.4, "eval_s": 2.5}
+{"epoch": 6, "loss": 0.21015848654011884, "val_family_macro_recall": 0.7801113621801246, "val_sample_recall": 0.8651067839195979, "val_auroc": 0.9893460044567693, "train_s": 18.8, "eval_s": 2.5}
+{"epoch": 7, "loss": 0.15361295777062575, "val_family_macro_recall": 0.7881641031694355, "val_sample_recall": 0.8682474874371859, "val_auroc": 0.9908732603478339, "train_s": 18.3, "eval_s": 2.5}
+{"epoch": 8, "loss": 0.15321547848482928, "val_family_macro_recall": 0.8088073639650405, "val_sample_recall": 0.8927449748743719, "val_auroc": 0.9913282803260861, "train_s": 19.1, "eval_s": 2.5}
+{"epoch": 9, "loss": 0.13130923149486382, "val_family_macro_recall": 0.7970111788165443, "val_sample_recall": 0.8746859296482412, "val_auroc": 0.9901427083132264, "train_s": 18.2, "eval_s": 2.4}
+{"epoch": 10, "loss": 0.11381605745603642, "val_family_macro_recall": 0.8045829355234094, "val_sample_recall": 0.8773555276381909, "val_auroc": 0.9905731308055429, "train_s": 18.5, "eval_s": 2.5}
+{"epoch": 11, "loss": 0.11080117818589012, "val_family_macro_recall": 0.8050906265464008, "val_sample_recall": 0.8870917085427136, "val_auroc": 0.9906867349980805, "train_s": 19.7, "eval_s": 2.6}
+{"epoch": 12, "loss": 0.10382655786039928, "val_family_macro_recall": 0.8029815508862855, "val_sample_recall": 0.8867776381909548, "val_auroc": 0.9915233176123898, "train_s": 18.7, "eval_s": 2.5}
+{"epoch": 13, "loss": 0.10742371388090154, "val_family_macro_recall": 0.8111496354405153, "val_sample_recall": 0.8889761306532663, "val_auroc": 0.9914192307032388, "train_s": 18.6, "eval_s": 2.5}
+{"epoch": 14, "loss": 0.09971211131972571, "val_family_macro_recall": 0.8150808361529199, "val_sample_recall": 0.8938442211055276, "val_auroc": 0.9913906118299565, "train_s": 19.1, "eval_s": 2.9}
+{"epoch": 15, "loss": 0.11274783620610833, "val_family_macro_recall": 0.8119923568436099, "val_sample_recall": 0.8918027638190955, "val_auroc": 0.9914221126975038, "train_s": 19.2, "eval_s": 2.5}
+TEST best_epoch=14 family_macro_recall=0.843 [0.7853, 0.8947] sample_recall=0.840 fpr=0.0073 auroc=0.9890
+=== linear seed 1 16:17
+train: 303 families, 37037 ransomware, 10931 benign | val 8711 | test 9585
+{"epoch": 1, "loss": 0.7878343840440114, "val_family_macro_recall": 0.4845253767833065, "val_sample_recall": 0.5364321608040201, "val_auroc": 0.9370924994155585, "train_s": 13.7, "eval_s": 1.2}
+{"epoch": 2, "loss": 0.4926406597097715, "val_family_macro_recall": 0.7203387182594432, "val_sample_recall": 0.7969535175879398, "val_auroc": 0.9805092068322834, "train_s": 15.0, "eval_s": 1.5}
+{"epoch": 3, "loss": 0.33565370589494703, "val_family_macro_recall": 0.7957116092342044, "val_sample_recall": 0.8624371859296482, "val_auroc": 0.987426696810986, "train_s": 13.7, "eval_s": 1.2}
+{"epoch": 4, "loss": 0.2064542821298043, "val_family_macro_recall": 0.8124671791321799, "val_sample_recall": 0.8878768844221105, "val_auroc": 0.9902405620719903, "train_s": 13.0, "eval_s": 1.2}
+{"epoch": 5, "loss": 0.14758360714962085, "val_family_macro_recall": 0.8443283764421532, "val_sample_recall": 0.9120603015075377, "val_auroc": 0.991683368828779, "train_s": 13.4, "eval_s": 1.2}
+{"epoch": 6, "loss": 0.11134959248205026, "val_family_macro_recall": 0.8294103624965853, "val_sample_recall": 0.902324120603015, "val_auroc": 0.9920217015508614, "train_s": 12.8, "eval_s": 1.2}
+{"epoch": 7, "loss": 0.08856893290455142, "val_family_macro_recall": 0.8507454758323115, "val_sample_recall": 0.9126884422110553, "val_auroc": 0.9921847017846381, "train_s": 13.0, "eval_s": 1.2}
+{"epoch": 8, "loss": 0.07685072822496294, "val_family_macro_recall": 0.8551037307615348, "val_sample_recall": 0.9159861809045227, "val_auroc": 0.9926513837861953, "train_s": 13.4, "eval_s": 1.2}
+{"epoch": 9, "loss": 0.06559213579942783, "val_family_macro_recall": 0.8541479457420217, "val_sample_recall": 0.9216394472361809, "val_auroc": 0.9930296622892526, "train_s": 13.4, "eval_s": 1.2}
+{"epoch": 10, "loss": 0.06353822077314059, "val_family_macro_recall": 0.8544922257735661, "val_sample_recall": 0.9219535175879398, "val_auroc": 0.9930905863075514, "train_s": 13.2, "eval_s": 1.2}
+{"epoch": 11, "loss": 0.05778819887588422, "val_family_macro_recall": 0.8663560313911397, "val_sample_recall": 0.9269786432160804, "val_auroc": 0.9930480266248014, "train_s": 13.0, "eval_s": 1.2}
+{"epoch": 12, "loss": 0.05025721928104758, "val_family_macro_recall": 0.8562665750895679, "val_sample_recall": 0.9246231155778895, "val_auroc": 0.993054058705821, "train_s": 13.9, "eval_s": 1.3}
+{"epoch": 13, "loss": 0.04835510370321572, "val_family_macro_recall": 0.8661480838141027, "val_sample_recall": 0.9261934673366834, "val_auroc": 0.9928101615632581, "train_s": 13.8, "eval_s": 1.3}
+{"epoch": 14, "loss": 0.05315515346204241, "val_family_macro_recall": 0.8628623733815987, "val_sample_recall": 0.9244660804020101, "val_auroc": 0.9929829471729112, "train_s": 13.3, "eval_s": 1.2}
+{"epoch": 15, "loss": 0.04945115513789157, "val_family_macro_recall": 0.8651096854582649, "val_sample_recall": 0.9255653266331658, "val_auroc": 0.9929387789352225, "train_s": 12.9, "eval_s": 1.2}
+TEST best_epoch=11 family_macro_recall=0.898 [0.8591, 0.9332] sample_recall=0.893 fpr=0.0102 auroc=0.9922
+=== proto_out seed 2 16:21
+train: 306 families, 36619 ransomware, 10931 benign | val 9345 | test 9369
+{"epoch": 1, "loss": 0.7151272048552831, "val_family_macro_recall": 0.4795549626110607, "val_sample_recall": 0.5292773493287632, "val_auroc": 0.9507543908861842, "train_s": 19.1, "eval_s": 2.6}
+{"epoch": 2, "loss": 0.5224199667572975, "val_family_macro_recall": 0.6557424314156028, "val_sample_recall": 0.725078548986004, "val_auroc": 0.9725052338561155, "train_s": 19.5, "eval_s": 2.9}
+{"epoch": 3, "loss": 0.44449792603651683, "val_family_macro_recall": 0.695221849815928, "val_sample_recall": 0.7557840616966581, "val_auroc": 0.9771175371758304, "train_s": 19.1, "eval_s": 2.4}
+{"epoch": 4, "loss": 0.29859044949213664, "val_family_macro_recall": 0.7461231978043407, "val_sample_recall": 0.7940588403313339, "val_auroc": 0.9837233871232205, "train_s": 18.8, "eval_s": 2.4}
+{"epoch": 5, "loss": 0.27757771909236906, "val_family_macro_recall": 0.7580986712095531, "val_sample_recall": 0.8131962296486718, "val_auroc": 0.9845904035954364, "train_s": 17.9, "eval_s": 2.4}
+{"epoch": 6, "loss": 0.20711028532435496, "val_family_macro_recall": 0.8135036805665063, "val_sample_recall": 0.8451870894030277, "val_auroc": 0.9873256747691014, "train_s": 18.2, "eval_s": 2.4}
+{"epoch": 7, "loss": 0.1607860427349806, "val_family_macro_recall": 0.8369125140214051, "val_sample_recall": 0.8450442730648386, "val_auroc": 0.9871511621031879, "train_s": 18.4, "eval_s": 2.3}
+{"epoch": 8, "loss": 0.1687420258919398, "val_family_macro_recall": 0.8142874656437241, "val_sample_recall": 0.8571836618109112, "val_auroc": 0.9881472192019279, "train_s": 18.3, "eval_s": 2.6}
+{"epoch": 9, "loss": 0.16875494576524944, "val_family_macro_recall": 0.8322239672480773, "val_sample_recall": 0.8750357040845472, "val_auroc": 0.9889930235163588, "train_s": 18.2, "eval_s": 2.5}
+{"epoch": 10, "loss": 0.11135005267957847, "val_family_macro_recall": 0.7983930502447747, "val_sample_recall": 0.8379034561553842, "val_auroc": 0.9893790786925947, "train_s": 18.5, "eval_s": 2.4}
+{"epoch": 11, "loss": 0.12462754317093641, "val_family_macro_recall": 0.8408065866537602, "val_sample_recall": 0.8667523564695802, "val_auroc": 0.9898335247913437, "train_s": 18.1, "eval_s": 2.3}
+{"epoch": 12, "loss": 0.12544691460207105, "val_family_macro_recall": 0.8311212601581034, "val_sample_recall": 0.8613253356183947, "val_auroc": 0.9895887925686254, "train_s": 18.2, "eval_s": 2.7}
+{"epoch": 13, "loss": 0.11301544706026713, "val_family_macro_recall": 0.8505679077042405, "val_sample_recall": 0.8728934590117109, "val_auroc": 0.9895581324669995, "train_s": 18.3, "eval_s": 2.5}
+{"epoch": 14, "loss": 0.12904067301812272, "val_family_macro_recall": 0.8499466091990594, "val_sample_recall": 0.8733219080262782, "val_auroc": 0.9894902901347739, "train_s": 18.9, "eval_s": 2.5}
+{"epoch": 15, "loss": 0.1073455687922736, "val_family_macro_recall": 0.850922654636317, "val_sample_recall": 0.8747500714081691, "val_auroc": 0.9895998862833287, "train_s": 18.2, "eval_s": 2.5}
+TEST best_epoch=15 family_macro_recall=0.823 [0.7599, 0.8792] sample_recall=0.867 fpr=0.0073 auroc=0.9917
+=== proto_in seed 2 16:27
+train: 306 families, 36619 ransomware, 10931 benign | val 9345 | test 9369
+{"epoch": 1, "loss": 0.6831076954801877, "val_family_macro_recall": 0.3631988434050606, "val_sample_recall": 0.4587260782633533, "val_auroc": 0.9438248421919082, "train_s": 17.8, "eval_s": 2.3}
+{"epoch": 2, "loss": 0.5164602850874265, "val_family_macro_recall": 0.529902016942469, "val_sample_recall": 0.6256783776063982, "val_auroc": 0.9648311567099359, "train_s": 18.1, "eval_s": 2.3}
+{"epoch": 3, "loss": 0.3970483000079791, "val_family_macro_recall": 0.6248447001801264, "val_sample_recall": 0.7276492430734076, "val_auroc": 0.9756132721301626, "train_s": 18.6, "eval_s": 2.4}
+{"epoch": 4, "loss": 0.3169955591360728, "val_family_macro_recall": 0.6859196545166251, "val_sample_recall": 0.766780919737218, "val_auroc": 0.9826036533918789, "train_s": 18.0, "eval_s": 2.3}
+{"epoch": 5, "loss": 0.26001715833942096, "val_family_macro_recall": 0.7739825525017789, "val_sample_recall": 0.8206226792345044, "val_auroc": 0.9851303993018029, "train_s": 19.0, "eval_s": 2.8}
+{"epoch": 6, "loss": 0.22842948871354263, "val_family_macro_recall": 0.8310402105951677, "val_sample_recall": 0.8566123964581548, "val_auroc": 0.9863809413394843, "train_s": 19.7, "eval_s": 2.7}
+{"epoch": 7, "loss": 0.19695589877665043, "val_family_macro_recall": 0.8114486173137596, "val_sample_recall": 0.8461868037703514, "val_auroc": 0.9873821186142413, "train_s": 18.9, "eval_s": 2.5}
+{"epoch": 8, "loss": 0.165056990335385, "val_family_macro_recall": 0.8321431868342314, "val_sample_recall": 0.8631819480148529, "val_auroc": 0.988408652951178, "train_s": 21.2, "eval_s": 3.6}
+{"epoch": 9, "loss": 0.16222378136590124, "val_family_macro_recall": 0.8448008027944383, "val_sample_recall": 0.88246215367038, "val_auroc": 0.9884257811590444, "train_s": 20.7, "eval_s": 3.4}
+{"epoch": 10, "loss": 0.13703015111386777, "val_family_macro_recall": 0.8456513545355843, "val_sample_recall": 0.8720365609825764, "val_auroc": 0.9887314069036796, "train_s": 19.9, "eval_s": 2.5}
+{"epoch": 11, "loss": 0.12520377518764386, "val_family_macro_recall": 0.846951007483511, "val_sample_recall": 0.8678948871750928, "val_auroc": 0.9893819130757471, "train_s": 19.4, "eval_s": 2.5}
+{"epoch": 12, "loss": 0.12330994717776775, "val_family_macro_recall": 0.8277262366716454, "val_sample_recall": 0.8500428449014568, "val_auroc": 0.9889501725194544, "train_s": 19.0, "eval_s": 2.4}
+{"epoch": 13, "loss": 0.12344400823737184, "val_family_macro_recall": 0.8549076979176172, "val_sample_recall": 0.8847472150814053, "val_auroc": 0.989140655258183, "train_s": 19.8, "eval_s": 2.6}
+{"epoch": 14, "loss": 0.13371822914729517, "val_family_macro_recall": 0.8547652234645017, "val_sample_recall": 0.8804627249357326, "val_auroc": 0.989490930156776, "train_s": 19.3, "eval_s": 2.4}
+{"epoch": 15, "loss": 0.13066690179208915, "val_family_macro_recall": 0.855357396282984, "val_sample_recall": 0.8823193373321908, "val_auroc": 0.9893728308587644, "train_s": 19.0, "eval_s": 2.5}
+TEST best_epoch=15 family_macro_recall=0.833 [0.7817, 0.8824] sample_recall=0.874 fpr=0.0107 auroc=0.9907
+=== linear seed 2 16:32
+train: 306 families, 36619 ransomware, 10931 benign | val 9345 | test 9369
+{"epoch": 1, "loss": 0.8072284132242202, "val_family_macro_recall": 0.5404645865749128, "val_sample_recall": 0.5347043701799485, "val_auroc": 0.9529659411986795, "train_s": 14.1, "eval_s": 1.5}
+{"epoch": 2, "loss": 0.529804507891337, "val_family_macro_recall": 0.7086719449506156, "val_sample_recall": 0.7822050842616395, "val_auroc": 0.9805197417529508, "train_s": 14.0, "eval_s": 1.3}
+{"epoch": 3, "loss": 0.32703778793414434, "val_family_macro_recall": 0.7902800577064353, "val_sample_recall": 0.8417594972864896, "val_auroc": 0.9860107648043489, "train_s": 13.9, "eval_s": 1.2}
+{"epoch": 4, "loss": 0.21700875846048195, "val_family_macro_recall": 0.8329693514150902, "val_sample_recall": 0.8790345615538417, "val_auroc": 0.9891042654357762, "train_s": 14.0, "eval_s": 1.3}
+{"epoch": 5, "loss": 0.158585641036431, "val_family_macro_recall": 0.8462205254057388, "val_sample_recall": 0.87617823479006, "val_auroc": 0.9892621984841109, "train_s": 14.2, "eval_s": 1.2}
+{"epoch": 6, "loss": 0.12349152248352765, "val_family_macro_recall": 0.8764836449702005, "val_sample_recall": 0.906740931162525, "val_auroc": 0.9907643606003431, "train_s": 13.9, "eval_s": 1.3}
+{"epoch": 7, "loss": 0.10454376147439083, "val_family_macro_recall": 0.8693164028468979, "val_sample_recall": 0.887460725506998, "val_auroc": 0.9904844576447459, "train_s": 15.2, "eval_s": 1.5}
+{"epoch": 8, "loss": 0.09117054796467225, "val_family_macro_recall": 0.8703933689870406, "val_sample_recall": 0.8917452156526706, "val_auroc": 0.9903201853308664, "train_s": 17.2, "eval_s": 1.3}
+{"epoch": 9, "loss": 0.07050657458603382, "val_family_macro_recall": 0.8819131390781559, "val_sample_recall": 0.8996001142530705, "val_auroc": 0.9905676605050224, "train_s": 15.3, "eval_s": 1.3}
+{"epoch": 10, "loss": 0.06670896218468746, "val_family_macro_recall": 0.8731220169476838, "val_sample_recall": 0.8981719508711796, "val_auroc": 0.9910529190915881, "train_s": 14.0, "eval_s": 1.2}
+{"epoch": 11, "loss": 0.06580648451733093, "val_family_macro_recall": 0.8821536483878403, "val_sample_recall": 0.9053127677806341, "val_auroc": 0.9910788247440552, "train_s": 13.5, "eval_s": 1.3}
+{"epoch": 12, "loss": 0.060642733223115405, "val_family_macro_recall": 0.8847409439970609, "val_sample_recall": 0.9048843187660668, "val_auroc": 0.9908335439310494, "train_s": 13.6, "eval_s": 1.5}
+{"epoch": 13, "loss": 0.061073215973253055, "val_family_macro_recall": 0.8798277113669094, "val_sample_recall": 0.9025992573550414, "val_auroc": 0.9911498976635296, "train_s": 13.9, "eval_s": 1.3}
+{"epoch": 14, "loss": 0.05292253014631569, "val_family_macro_recall": 0.88194872521035, "val_sample_recall": 0.9040274207369323, "val_auroc": 0.9911142697720777, "train_s": 13.9, "eval_s": 1.6}
+{"epoch": 15, "loss": 0.05796016741854449, "val_family_macro_recall": 0.882962945074536, "val_sample_recall": 0.9047415024278778, "val_auroc": 0.9911552616574523, "train_s": 14.3, "eval_s": 1.3}
+TEST best_epoch=12 family_macro_recall=0.873 [0.8219, 0.9165] sample_recall=0.895 fpr=0.0073 auroc=0.9917

@@ -1,0 +1,7 @@
+features,model,fam_mean,fam_std,min10,sample_recall,fpr,auroc
+logcount16,LR,0.437,0.079,0.436,0.534,0.01,0.919
+logcount16,XGBoost,0.684,0.026,0.685,0.761,0.01,0.969
+n_nonempty,LR,0.107,0.093,0.081,0.092,0.006,0.806
+n_nonempty,XGBoost,0.107,0.093,0.081,0.092,0.006,0.804
+presence16,LR,0.109,0.098,0.081,0.089,0.005,0.86
+presence16,XGBoost,0.121,0.032,0.104,0.109,0.004,0.875

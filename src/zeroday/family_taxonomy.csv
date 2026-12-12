@@ -1,0 +1,463 @@
+family,samples,category,note
+Loki,12171,non_ransomware,stealer
+MSIL,11355,generic,AV generic/heuristic name
+STOP,2917,ransomware,
+GandCrab,1983,ransomware,
+LockBit,1751,ransomware,
+Zeppelin,1585,ransomware,
+ConvAgent,1448,generic,AV generic/heuristic name
+Disabler,1244,generic,AV generic/heuristic name
+Bladabindi,935,non_ransomware,RAT (njRAT)
+Jalapeno,825,generic,AV generic/heuristic name
+Fragtor,637,generic,AV generic/heuristic name
+Razy,568,generic,AV generic/heuristic name
+Prometheus,554,ransomware,
+Blocker,520,generic,AV generic/heuristic name
+MSILHeracles,519,generic,AV generic/heuristic name
+Lumma,470,non_ransomware,stealer
+AsyncRAT,398,non_ransomware,RAT
+EEIA,395,generic,AV generic/heuristic name
+Symmi,391,generic,AV generic/heuristic name
+Mardom,386,generic,AV generic/heuristic name
+XWorm,353,non_ransomware,RAT
+TrickBot,318,non_ransomware,banking trojan
+Marte,296,generic,AV generic/heuristic name
+Quasar,290,non_ransomware,RAT
+MSILMamut,286,generic,AV generic/heuristic name
+Dridex,284,non_ransomware,banking trojan
+Sodinokibi,263,ransomware,
+Nanobot,244,non_ransomware,RAT (NanoCore)
+Marsilia,243,generic,AV generic/heuristic name
+WannaCry,242,ransomware,
+Vebzenpak,209,generic,AV generic/heuristic name
+Genie,204,generic,AV generic/heuristic name
+Babuk,173,ransomware,
+Sality,164,non_ransomware,file infector
+Vilsel,161,generic,AV generic/heuristic name
+AdLoad,161,non_ransomware,adware
+Cerber,149,ransomware,
+Brresmon,139,generic,AV generic/heuristic name
+Ursu,128,generic,AV generic/heuristic name
+Conti,125,ransomware,
+Gen2,124,generic,AV generic/heuristic name
+IMPS,122,generic,AV generic/heuristic name
+Nymaim,122,non_ransomware,downloader
+Xorist,111,ransomware,
+Poison,109,non_ransomware,RAT (PoisonIvy)
+CryptInject,105,generic,AV generic/heuristic name
+Vidar,103,non_ransomware,stealer
+EEGO,100,generic,AV generic/heuristic name
+FlyStudio,96,generic,AV generic/heuristic name
+BadJoke,91,non_ransomware,joke
+Ramnit,87,non_ransomware,banking trojan/worm
+Phobos,84,ransomware,
+Locky,82,ransomware,
+Medusa,80,ransomware,
+Nemesis,77,uncertain,
+Lamer,76,generic,AV generic/heuristic name
+Akira,76,ransomware,
+Delshad,74,generic,AV generic/heuristic name
+HLLP,71,generic,AV generic/heuristic name
+KillMBR,70,non_ransomware,wiper
+HydraCrypt,69,ransomware,
+Alien,68,generic,AV generic/heuristic name
+Azov,67,non_ransomware,wiper posing as ransomware
+DiskWriter,66,non_ransomware,MBR overwriter
+Meterpreter,66,non_ransomware,C2
+RedLineStealer,66,non_ransomware,stealer
+DarkKomet,66,non_ransomware,RAT
+MyDoom,65,non_ransomware,worm
+CryptoJoker,63,ransomware,
+Enigma,62,uncertain,
+Mallox,61,ransomware,
+TeslaCrypt,61,ransomware,
+Nitro,59,uncertain,
+LockScreen,59,ransomware,
+Urausy,58,ransomware,
+BlackMoon,57,non_ransomware,banking trojan
+Hive,56,ransomware,
+Rogue,55,generic,AV generic/heuristic name
+Discord,55,uncertain,
+Reveton,54,ransomware,
+Dnoper,53,generic,AV generic/heuristic name
+Donut,53,non_ransomware,loader
+Yakes,51,generic,AV generic/heuristic name
+Gorgon,51,uncertain,
+GlobeImposter,51,ransomware,
+DoTheTuk,51,uncertain,
+Osiris,49,uncertain,
+Cryptz,48,ransomware,
+Patcher,47,generic,AV generic/heuristic name
+Crusis,47,ransomware,
+Black,45,generic,AV generic/heuristic name
+Predator,45,non_ransomware,stealer
+HiddenTear,45,ransomware,
+BlackCat,44,ransomware,
+Chaos,43,ransomware,
+PornoAsset,43,ransomware,
+Magania,42,non_ransomware,game-stealer
+Avaddon,39,ransomware,
+DarkSide,38,ransomware,
+TorrentLocker,36,ransomware,
+Adhubllka,35,ransomware,
+Egregor,33,ransomware,
+Alureon,33,non_ransomware,rootkit
+Possible,33,generic,AV generic/heuristic name
+ZLoader,32,non_ransomware,banking trojan
+Makop,31,ransomware,
+Basta,31,ransomware,
+PennyWise,31,uncertain,
+Petya,29,ransomware,
+Ryuk,28,ransomware,
+DopplePaymer,28,ransomware,
+Zombie,28,generic,AV generic/heuristic name
+Spora,28,ransomware,
+CryPren,27,ransomware,
+Rents,26,generic,AV generic/heuristic name
+Viking,26,ransomware,
+Aurora,25,uncertain,
+VirLock,25,ransomware,
+Kangar,24,generic,AV generic/heuristic name
+DarkyLock,23,ransomware,
+CryptoLocker,23,ransomware,
+Crysis,22,ransomware,
+CMLocker,21,ransomware,
+Rhysida,21,ransomware,
+Witch,21,uncertain,
+CryptoDef,21,ransomware,
+Thanos,21,ransomware,
+Panda,21,uncertain,
+Bazar,21,non_ransomware,loader
+BazarLoader,21,non_ransomware,loader
+AvKill,20,non_ransomware,AV killer
+Ajef,20,generic,AV generic/heuristic name
+BlackMatter,20,ransomware,
+Venus,19,ransomware,
+Bodegun,19,ransomware,
+Troldesh,19,ransomware,
+Genasom,19,generic,AV generic/heuristic name
+Qilin,18,ransomware,
+Mimikatz,18,non_ransomware,hacktool
+Knight,18,ransomware,
+Giant,18,generic,AV generic/heuristic name
+Shade,17,ransomware,
+Nemty,17,ransomware,
+LockFile,17,ransomware,
+Wasted,17,ransomware,
+Play,17,ransomware,
+Comet,16,uncertain,
+Djvu,16,ransomware,
+XiaoBa,16,ransomware,
+Lineage,16,non_ransomware,game-stealer
+Magni,16,uncertain,
+Malex,16,generic,AV generic/heuristic name
+Smoke,16,non_ransomware,loader
+Ragnar,16,ransomware,
+Mira,16,uncertain,
+MarsStealer,16,non_ransomware,stealer
+NetWalker,15,ransomware,
+Skeeyah,15,generic,AV generic/heuristic name
+INCRansom,15,ransomware,
+Hermes,15,ransomware,
+Clop,15,ransomware,
+Hawkeye,15,non_ransomware,stealer
+CryptoWall,15,ransomware,
+Diop,14,generic,AV generic/heuristic name
+Pikabot,14,non_ransomware,loader
+Cactus,14,ransomware,
+DeathRansom,14,ransomware,
+Eternity,13,ransomware,
+Zeroaccess,13,non_ransomware,rootkit bot
+Cryak,13,ransomware,
+HTOT,13,generic,AV generic/heuristic name
+Killer,13,generic,AV generic/heuristic name
+CrypMod,13,ransomware,
+Blind,13,ransomware,
+CryptConsole,13,ransomware,
+MountLocker,12,ransomware,
+Weelsof,12,ransomware,
+Kovter,12,non_ransomware,click-fraud
+Hruu,12,ransomware,
+Samas,11,ransomware,
+Havoc,11,non_ransomware,C2
+HakBit,11,ransomware,
+Crypter,11,generic,AV generic/heuristic name
+GPCode,11,ransomware,
+Jigsaw,10,ransomware,
+Lazarus,10,generic,AV generic/heuristic name
+Protect,10,generic,AV generic/heuristic name
+DCOM,10,ransomware,
+Invader,10,uncertain,
+TimeTime,10,ransomware,
+XData,10,ransomware,
+Pitou,9,non_ransomware,rootkit
+Snatch,9,ransomware,
+PornoBlocker,9,ransomware,
+AvosLocker,9,ransomware,
+PadCrypt,9,ransomware,
+FakeSupport,9,non_ransomware,tech-support scam
+Maze,9,ransomware,
+MBRLock,9,ransomware,
+Snake,9,ransomware,
+Birele,8,ransomware,
+Sneaky,8,uncertain,
+Ouroboros,8,ransomware,
+AxLocker,8,ransomware,
+Rakhni,8,ransomware,
+BlackSuit,8,ransomware,
+Mystic,8,uncertain,
+CTBlocker,8,ransomware,
+BigHead,8,ransomware,
+Minerva,8,ransomware,
+Natas,8,uncertain,
+Pandora,8,ransomware,
+Noko,7,uncertain,
+Hunters,7,ransomware,
+KillDisk,7,non_ransomware,wiper
+HelloKitty,7,ransomware,
+BlackHole,7,ransomware,
+Poaz,7,generic,AV generic/heuristic name
+Kraken,7,uncertain,
+Mespinoza,7,ransomware,
+Rook,7,ransomware,
+Rapid,7,ransomware,
+Trigona,7,ransomware,
+Mimic,7,ransomware,
+ScreenLocker,6,generic,AV generic/heuristic name
+Koxic,6,ransomware,
+LolKek,6,ransomware,
+Locker,6,generic,AV generic/heuristic name
+Royal,6,ransomware,
+Zudochka,6,uncertain,
+Zerber,6,ransomware,
+Redeemer,6,ransomware,
+Sage,6,ransomware,
+SystemBC,6,non_ransomware,proxy bot
+HelloXD,6,ransomware,
+RanHassan,6,ransomware,
+FileCrypt,6,ransomware,
+Pony,6,non_ransomware,stealer
+NJRat,5,non_ransomware,RAT
+DearCry,5,ransomware,
+CriLock,5,ransomware,
+BianLian,5,ransomware,
+Buhtrap,5,non_ransomware,banking/APT
+COBRA,5,uncertain,
+Matrix,5,ransomware,
+Cyborg,5,ransomware,
+Crowti,5,ransomware,
+CashCrypt,5,uncertain,
+BlackKingdom,5,ransomware,
+Gaqq,5,generic,AV generic/heuristic name
+GarrantDecrypt,5,ransomware,
+Dharma,5,ransomware,
+BadNews,4,uncertain,
+Fantom,4,ransomware,
+Vohuk,4,ransomware,
+Instabot,4,non_ransomware,bot
+NoCry,4,ransomware,
+Pay2Key,4,ransomware,
+DoubleZero,4,non_ransomware,wiper
+Surtr,4,ransomware,
+BruteForce,4,uncertain,
+Teerac,4,ransomware,
+MoneyMessage,4,ransomware,
+Epsilon,4,uncertain,
+TrueBot,4,non_ransomware,loader
+Lorenz,4,ransomware,
+BlackOut,4,uncertain,
+Cylance,4,uncertain,
+Gatq,4,generic,AV generic/heuristic name
+OctoCrypt,4,ransomware,
+Tobfy,4,ransomware,
+CyberVolk,4,ransomware,
+AstraLocker,4,ransomware,
+CryFile,3,ransomware,
+ECMC,3,generic,AV generic/heuristic name
+Paradise,3,ransomware,
+Poweliks,3,non_ransomware,fileless click-fraud
+Nitrogen,3,uncertain,
+Cuba,3,ransomware,
+Krypter,3,generic,AV generic/heuristic name
+EyeDocx,3,ransomware,
+ChileLocker,3,ransomware,
+RansomHub,3,ransomware,
+DefenderControl,3,non_ransomware,tool
+JSWorm,3,ransomware,
+GOGO,3,ransomware,
+Veil,3,generic,AV generic/heuristic name
+Buran,3,ransomware,
+Sugar,3,ransomware,
+Azero,3,uncertain,
+FunkSec,3,ransomware,
+Helldown,3,ransomware,
+Alpha,3,ransomware,
+GravityRAT,3,non_ransomware,RAT
+Onyx,3,ransomware,
+Albabat,3,ransomware,
+SamSam,3,ransomware,
+Brook,3,uncertain,
+BadRabbit,3,ransomware,
+LockCrypt,3,ransomware,
+BlackCocaine,3,ransomware,
+NightSky,3,ransomware,
+Cicada,3,ransomware,
+Critroni,3,ransomware,
+Gendarmerie,3,uncertain,
+Lyposit,3,ransomware,
+InterLock,3,ransomware,
+Satan,3,ransomware,
+AesCrypt,3,ransomware,
+Maui,3,ransomware,
+Ghost,3,ransomware,
+CloudSword,3,uncertain,
+Agenda,3,ransomware,
+DarkBit,2,ransomware,
+Erica,2,uncertain,
+Crypted,2,generic,AV generic/heuristic name
+kPot,2,non_ransomware,stealer
+SunCrypt,2,ransomware,
+Dyre,2,non_ransomware,banking trojan
+Mischa,2,ransomware,
+SFile,2,ransomware,
+DoubleFace,2,uncertain,
+Crytox,2,ransomware,
+CrypShed,2,uncertain,
+Prestige,2,ransomware,
+Fonix,2,ransomware,
+Obfuscate,2,generic,AV generic/heuristic name
+TellYouThePass,2,ransomware,
+BlackHunt,2,ransomware,
+WinLock,2,ransomware,
+Chimera,2,ransomware,
+Cyclops,2,ransomware,
+Vaggen,2,generic,AV generic/heuristic name
+HermeticWiper,2,non_ransomware,wiper
+DCRTR,2,uncertain,
+Miuref,2,non_ransomware,trojan
+AESRT,2,ransomware,
+Ranion,2,ransomware,
+Quantum,2,ransomware,
+Aura,2,uncertain,
+MoneyBird,2,ransomware,
+Amber,2,uncertain,
+Scarab,2,ransomware,
+Kuiper,2,ransomware,
+Carbanak,2,non_ransomware,banking/APT
+GoldenEye,2,ransomware,
+Chameleon,2,uncertain,
+Yanluow,2,ransomware,
+Shopper,2,generic,AV generic/heuristic name
+DirCrypt,2,ransomware,
+Nefilim,2,ransomware,
+Amnesia,2,ransomware,
+Maoloa,1,ransomware,
+Proton,1,ransomware,
+Khonsari,1,ransomware,
+KeyPass,1,ransomware,
+JigsawLocker,1,ransomware,
+Atom,1,uncertain,
+Scatter,1,uncertain,
+Maria,1,uncertain,
+Splinter,1,non_ransomware,C2
+CryptXXX,1,ransomware,
+GoGoogle,1,ransomware,
+HakunaMatata,1,ransomware,
+InfinityLock,1,ransomware,
+Exmatter,1,non_ransomware,exfil tool
+Corona,1,ransomware,
+Blue Eagle,1,ransomware,
+Mole,1,uncertain,
+Karo,1,ransomware,
+RanzyLocker,1,ransomware,
+Bucbi,1,ransomware,
+Ekans,1,ransomware,
+CrypWall,1,ransomware,
+Godzilla,1,non_ransomware,loader
+Stupid,1,ransomware,
+Slam,1,uncertain,
+Alphabet,1,ransomware,
+Bagli,1,uncertain,
+Cryptonite,1,ransomware,
+Ymir,1,ransomware,
+Cring,1,ransomware,
+Defray,1,ransomware,
+ZeroLock,1,ransomware,
+Nevada,1,ransomware,
+Everbe,1,ransomware,
+EvilNominatus,1,ransomware,
+Ransom32,1,ransomware,
+HermeticRansom,1,ransomware,
+Qwerty,1,ransomware,
+Prince,1,ransomware,
+Sorena,1,ransomware,
+Diavol,1,ransomware,
+Tear,1,ransomware,
+Yatron,1,ransomware,
+CryZip,1,ransomware,
+DeathHiddenTear,1,ransomware,
+Grief,1,ransomware,
+Hydra,1,uncertain,
+Termite,1,ransomware,
+PhoenixLocker,1,ransomware,
+Syrk,1,ransomware,
+Alkhal,1,ransomware,
+RALord,1,ransomware,
+CryptoLock,1,ransomware,
+HavanaCrypt,1,ransomware,
+HDLocker,1,ransomware,
+Radamant,1,ransomware,
+RansomEXX,1,ransomware,
+BTCWare,1,ransomware,
+AzzaSec,1,ransomware,
+Shark,1,uncertain,
+Purgen,1,ransomware,
+WhisperGate,1,non_ransomware,wiper
+GoodWill,1,ransomware,
+Morpheus,1,uncertain,
+DeriaLock,1,ransomware,
+SolidBit,1,ransomware,
+BlackSnake,1,ransomware,
+HSLU,1,ransomware,
+Sekhmet,1,ransomware,
+Cyrat,1,ransomware,
+DarkPower,1,ransomware,
+LooCipher,1,ransomware,
+Rokku,1,ransomware,
+HardBit,1,ransomware,
+Cartel,1,ransomware,
+Fury,1,ransomware,
+PassLock,1,ransomware,
+Uniwinnicrypt,1,ransomware,
+Alphaware,1,ransomware,
+Bandit,1,uncertain,
+RedEnergy,1,ransomware,
+RTM Locker,1,ransomware,
+KillerLocker,1,ransomware,
+RegretLocker,1,ransomware,
+Rensen,1,ransomware,
+RedAlert,1,ransomware,
+Xmas,1,ransomware,
+FreeMe,1,ransomware,
+Beast,1,ransomware,
+Crypt888,1,ransomware,
+Kodex,1,ransomware,
+RanserKD,1,ransomware,
+Colossus,1,ransomware,
+Angel,1,uncertain,
+Creepy,1,uncertain,
+Apocalypse,1,ransomware,
+Flocked,1,ransomware,
+CryLock,1,ransomware,
+Gojdue,1,ransomware,
+Clinix,1,uncertain,
+HDDCryptor,1,ransomware,
+Seftad,1,ransomware,
+Gash,1,uncertain,
+Crimson,1,non_ransomware,RAT
+Clown,1,ransomware,
+Rector,1,uncertain,
+Kasseika,1,ransomware,
+Bisamware,1,ransomware,
+EncoderCSL,1,ransomware,
+VegaLocker,1,ransomware,

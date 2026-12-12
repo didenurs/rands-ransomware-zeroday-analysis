@@ -1,0 +1,34 @@
+token cache loaded in 55s
+[exe_vrw_s0] tfidf (20371, 15000) in 80s
+[exe_vrw_s0] LogisticRegression trained in 1.3s
+[exe_vrw_s0] LinearSVM trained in 4.7s
+[exe_vrw_s0] XGBoost trained in 497.0s
+[exe_vrw_s0] RandomForest trained in 7.7s
+[exe_vrw_s0] MLP_SVD trained in 60.6s
+[exe_vrw_s0] LogisticRegression famMacroR=0.883 R=0.845 testFPR=0.0102 | default thr: FPR=0.0137 R=0.869
+[exe_vrw_s0] LinearSVM          famMacroR=0.947 R=0.941 testFPR=0.0115 | default thr: FPR=0.0060 R=0.915
+[exe_vrw_s0] XGBoost            famMacroR=0.880 R=0.872 testFPR=0.0111 | default thr: FPR=0.0077 R=0.863
+[exe_vrw_s0] RandomForest       famMacroR=0.818 R=0.817 testFPR=0.0090 | default thr: FPR=0.0107 R=0.855
+[exe_vrw_s0] MLP_SVD            famMacroR=0.903 R=0.896 testFPR=0.0115 | default thr: FPR=0.0120 R=0.898
+[exe_vrw_s1] tfidf (20436, 15000) in 84s
+[exe_vrw_s1] LogisticRegression trained in 1.3s
+[exe_vrw_s1] LinearSVM trained in 3.7s
+[exe_vrw_s1] XGBoost trained in 412.2s
+[exe_vrw_s1] RandomForest trained in 8.6s
+[exe_vrw_s1] MLP_SVD trained in 48.7s
+[exe_vrw_s1] LogisticRegression famMacroR=0.809 R=0.861 testFPR=0.0115 | default thr: FPR=0.0124 R=0.868
+[exe_vrw_s1] LinearSVM          famMacroR=0.865 R=0.921 testFPR=0.0132 | default thr: FPR=0.0077 R=0.897
+[exe_vrw_s1] XGBoost            famMacroR=0.836 R=0.875 testFPR=0.0115 | default thr: FPR=0.0098 R=0.865
+[exe_vrw_s1] RandomForest       famMacroR=0.737 R=0.832 testFPR=0.0098 | default thr: FPR=0.0137 R=0.848
+[exe_vrw_s1] MLP_SVD            famMacroR=0.811 R=0.879 testFPR=0.0073 | default thr: FPR=0.0102 R=0.900
+[exe_vrw_s2] tfidf (20440, 15000) in 76s
+[exe_vrw_s2] LogisticRegression trained in 1.2s
+[exe_vrw_s2] LinearSVM trained in 3.8s
+[exe_vrw_s2] XGBoost trained in 522.2s
+[exe_vrw_s2] RandomForest trained in 7.8s
+[exe_vrw_s2] MLP_SVD trained in 48.7s
+[exe_vrw_s2] LogisticRegression famMacroR=0.760 R=0.808 testFPR=0.0124 | default thr: FPR=0.0124 R=0.810
+[exe_vrw_s2] LinearSVM          famMacroR=0.828 R=0.896 testFPR=0.0077 | default thr: FPR=0.0064 R=0.869
+[exe_vrw_s2] XGBoost            famMacroR=0.825 R=0.853 testFPR=0.0094 | default thr: FPR=0.0081 R=0.843
+[exe_vrw_s2] RandomForest       famMacroR=0.741 R=0.775 testFPR=0.0085 | default thr: FPR=0.0115 R=0.813
+[exe_vrw_s2] MLP_SVD            famMacroR=0.800 R=0.851 testFPR=0.0111 | default thr: FPR=0.0064 R=0.833

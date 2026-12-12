@@ -1,0 +1,45 @@
+{
+ "accessed_registry_keys": [
+  "\\REGISTRY\\MACHINE\\Software\\Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\MiniDumpAuxiliaryDlls",
+  "\\REGISTRY\\MACHINE\\Software\\Microsoft\\Windows\\Windows Error Reporting",
+  "\\REGISTRY\\USER\\S-1-5-21-870151485-863566166-2146164720-1000\\Software\\Microsoft\\Windows\\Windows Error Reporting",
+  "\\Registry\\Machine\\Software\\Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\AeDebug",
+  "\\Registry\\Machine\\System\\CurrentControlSet\\Control\\ComputerName\\ActiveComputerName",
+  "\\REGISTRY\\USER\\S-1-5-21-870151485-863566166-2146164720-1000\\Software\\Microsoft\\Windows\\Windows Error Reporting\\Consent",
+  "\\REGISTRY\\MACHINE\\Software\\Microsoft\\Windows\\Windows Error Reporting\\Consent",
+  "\\REGISTRY\\MACHINE\\SOFTWARE\\Microsoft\\Reliability Analysis\\RAC",
+  "\\Registry\\Machine\\System\\CurrentControlSet\\Control\\Nls\\Locale\\Alternate Sorts",
+  "\\REGISTRY\\MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\LanguagePack\\SurrogateFallback\\SimSun"
+ ],
+ "created_registry_keys": [
+  "ExceptionRecord - \\REGISTRY\\MACHINE\\Software\\Wow6432Node\\Microsoft\\Windows\\Windows Error Reporting\\Debug"
+ ],
+ "accessed_files": [],
+ "created_files": [],
+ "deleted_files": [],
+ "changed_files": [],
+ "network_traffic_ips": [],
+ "network_dns_lookups": [],
+ "created_process": [
+  "${SamplePath}\\48fd7657871bea538fb7afa1d6823135f7df9bdc48c96b5a33e94444cf52dd45.exe",
+  "C:\\Windows\\SysWOW64\\WerFault.exe"
+ ],
+ "killed_process": [
+  "${SamplePath}\\48fd7657871bea538fb7afa1d6823135f7df9bdc48c96b5a33e94444cf52dd45.exe",
+  "C:\\Windows\\SysWOW64\\WerFault.exe"
+ ],
+ "processes_tree": [
+  "1312 - ${SamplePath}\\48fd7657871bea538fb7afa1d6823135f7df9bdc48c96b5a33e94444cf52dd45.exe"
+ ],
+ "accessed_mutexes": [],
+ "created_mutexes": [
+  "Local\\WERReportingForProcess1312",
+  "Global\\bd71c73f-5fbb-11ed-a685-e1dc661fcb42"
+ ],
+ "loaded_modules": [],
+ "executed_commands": [
+  "${SamplePath}\\48fd7657871bea538fb7afa1d6823135f7df9bdc48c96b5a33e94444cf52dd45.exe",
+  "C:\\Windows\\SysWOW64\\WerFault.exe -u -p 1312 -s 300"
+ ],
+ "critical_api_calls": []
+}
