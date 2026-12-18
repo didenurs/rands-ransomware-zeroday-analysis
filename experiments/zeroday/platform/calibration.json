@@ -13,5 +13,27 @@
  "proto_val_benign_mean": -11.380474260817804,
  "proto_val_benign_std": 3.9119279302251093,
  "svm_val_benign_mean": -1.523048230132374,
- "svm_val_benign_std": 0.5382995052761282
+ "svm_val_benign_std": 0.5382995052761282,
+ "final": {
+  "rule": "final = sum(weight * 1/(1+exp(-(score-threshold)/scale))); ransomware if final > 0.5",
+  "weights_from": "validation F1 at each model's threshold",
+  "cutoff": 0.5,
+  "models": {
+   "proto": {
+    "val_f1": 0.9513381995133819,
+    "scale": 3.9119279302251093,
+    "weight": 0.33048901857715185
+   },
+   "svm": {
+    "val_f1": 0.9601930036188179,
+    "scale": 0.5382995052761282,
+    "weight": 0.33356512286897505
+   },
+   "ensemble": {
+    "val_f1": 0.9670461354104254,
+    "scale": 0.8508804496931368,
+    "weight": 0.33594585855387316
+   }
+  }
+ }
 }

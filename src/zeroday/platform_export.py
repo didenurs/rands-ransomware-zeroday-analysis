@@ -80,8 +80,45 @@ def calibrate(svm_val, saved):
     saved_ens = json.loads((EXP / "ensemble" / f"{SPLIT}_{RUN}+LinearSVM_s{SEED}.json").read_text())
     print("saved ensemble threshold:", saved_ens["val"]["threshold"], "| recomputed:", cal["ensemble_threshold"])
     assert abs(saved_ens["val"]["threshold"] - cal["ensemble_threshold"]) < 1e-6
+    cal["final"] = final_decision_params(cal, p["val"].astype(float), svm_val, yv)
     (OUT / "calibration.json").write_text(json.dumps(cal, indent=1), encoding="utf-8")
     return cal, p
+
+
+def final_decision_params(cal, proto_val, svm_val, yv):
+    """Parameters of the platform's final decision (platform only, not part of the thesis results).
+
+    Each model's score s is mapped to 0-1 with 1 / (1 + exp(-(s - threshold) / scale)): a score at the
+    model's threshold gives 0.5. scale = std of the model's scores on the validation benign reports.
+    The final score is the weighted mean of the three values; weights are proportional to each model's
+    F1 on the validation set (families unseen in training) at its own threshold. Final > 0.5 -> ransomware.
+    Only validation data is used, as for the thresholds.
+    """
+    z = lambda s, m: (s - cal[f"{m}_val_benign_mean"]) / cal[f"{m}_val_benign_std"]
+    ens_val = (z(proto_val, "proto") + z(svm_val, "svm")) / 2
+    out = {"rule": "final = sum(weight * 1/(1+exp(-(score-threshold)/scale))); ransomware if final > 0.5",
+           "weights_from": "validation F1 at each model's threshold", "cutoff": 0.5, "models": {}}
+    for name, s, t in (("proto", proto_val, cal["proto_threshold"]), ("svm", svm_val, cal["svm_threshold"]),
+                       ("ensemble", ens_val, cal["ensemble_threshold"])):
+        pred = s > t
+        tp, fp, fn = int((pred & (yv == 1)).sum()), int((pred & (yv == 0)).sum()), int((~pred & (yv == 1)).sum())
+        out["models"][name] = {"val_f1": 2 * tp / (2 * tp + fp + fn), "scale": float(s[yv == 0].std() + 1e-9)}
+    total = sum(m["val_f1"] for m in out["models"].values())
+    for m in out["models"].values():
+        m["weight"] = m["val_f1"] / total
+    return out
+
+
+def add_final_only():
+    """Add the final-decision parameters to the existing calibration.json without refitting anything."""
+    cal = json.loads((OUT / "calibration.json").read_text(encoding="utf-8"))
+    saved = np.load(EXP / "baselines" / f"{SPLIT}_s{SEED}_scores.npz", allow_pickle=True)
+    p = np.load(EXP / "proto" / f"{RUN}_s{SEED}" / "scores.npz", allow_pickle=True)
+    yv = saved["y_val"]
+    assert (p["y_val"] == yv).all()
+    cal["final"] = final_decision_params(cal, p["val"].astype(float), saved["LinearSVM_val"].astype(float), yv)
+    (OUT / "calibration.json").write_text(json.dumps(cal, indent=1), encoding="utf-8")
+    print(json.dumps(cal["final"], indent=1))
 
 
 def pick_cases(cal, p, svm_test, saved):
@@ -193,6 +230,9 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     if "--results-only" in sys.argv:
         export_results()
+        return
+    if "--final-only" in sys.argv:
+        add_final_only()
         return
     export_results()
     svm_val, svm_test, saved = fit_baseline()

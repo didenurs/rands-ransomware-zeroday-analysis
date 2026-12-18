@@ -11,6 +11,8 @@ The same steps as the offline experiments, applied to one uploaded JSON file:
      similarity to the nearest ransomware and nearest benign prototype
   5. TF-IDF + LinearSVM baseline and the score-level ensemble (z-scores on validation benign,
      equal-weight mean, threshold at 1% FPR on validation)
+  6. final decision (platform only): the three scores mapped to 0-1 around their thresholds and
+     averaged with weights proportional to validation F1; final > 0.5 -> ransomware
 
 All frozen parameters come from experiments/zeroday/platform/ (made by platform_export.py).
 """
@@ -105,6 +107,8 @@ class ZeroDayScorer:
         z_p = (base - c["proto_val_benign_mean"]) / c["proto_val_benign_std"]
         z_s = (svm - c["svm_val_benign_mean"]) / c["svm_val_benign_std"]
         ens = (z_p + z_s) / 2
+        final = self.final_decision({"proto": (base, self.threshold), "svm": (svm, c["svm_threshold"]),
+                                     "ensemble": (float(ens), c["ensemble_threshold"])})
         t["baseline_ms"] = 1000 * (time.perf_counter() - t0)
         t["total_ms"] = sum(t.values())
 
@@ -115,7 +119,20 @@ class ZeroDayScorer:
                 "svm": {"score": svm, "threshold": c["svm_threshold"], "ransomware": svm > c["svm_threshold"]},
                 "ensemble": {"score": float(ens), "threshold": c["ensemble_threshold"],
                              "ransomware": bool(ens > c["ensemble_threshold"]), "z_proto": z_p, "z_svm": z_s},
-                "explanation": pd.DataFrame(rows), "timing_ms": t}
+                "final": final, "explanation": pd.DataFrame(rows), "timing_ms": t}
+
+    def final_decision(self, scores):
+        """Platform-only final decision: each (score, threshold) is mapped to 0-1 (threshold -> 0.5) and the
+        values are averaged with weights proportional to validation F1 (parameters in calibration.json)."""
+        f = self.cal["final"]
+        parts = []
+        for name, (s, thr) in scores.items():
+            m = f["models"][name]
+            p = float(1 / (1 + np.exp(-(s - thr) / m["scale"])))
+            parts.append({"model": name, "score": s, "threshold": thr, "p": p, "val_f1": m["val_f1"],
+                          "weight": m["weight"], "contribution": m["weight"] * p})
+        score = sum(x["contribution"] for x in parts)
+        return {"score": score, "ransomware": score > f["cutoff"], "cutoff": f["cutoff"], "parts": parts}
 
     # ------------------------------------------------------------------ helpers
     def examples(self, text, per_category=4):

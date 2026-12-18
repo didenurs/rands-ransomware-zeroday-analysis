@@ -83,6 +83,55 @@ def decision_card(col, title, subtitle, is_ransom, score, threshold, main=False)
         st.markdown(f"Score **{score:.2f}** &nbsp; / &nbsp; threshold {threshold:.2f}")
 
 
+FINAL_MODEL_EN = {"proto": "Prototype detector (main)", "svm": "TF-IDF Linear SVM", "ensemble": "Ensemble"}
+
+
+def final_card(fin):
+    """One decision from the three models: weighted mean of their 0-1 scores (weights from validation F1)."""
+    word = "RANSOMWARE" if fin["ransomware"] else "BENIGN"
+    badge = "status-badge-ransom" if fin["ransomware"] else "status-badge-benign"
+    with st.container(border=True):
+        st.markdown("#### Final decision")
+        c1, c2 = st.columns([1, 2])
+        with c1:
+            st.markdown(f'<span class="{badge}">{"⚠" if fin["ransomware"] else "✓"} {word}</span>',
+                        unsafe_allow_html=True)
+            st.markdown(f"Final score **{fin['score']:.2f}**")
+            st.caption(f"0 = benign, 1 = ransomware; above {fin['cutoff']:.1f} → ransomware")
+        with c2:
+            fig = go.Figure()
+            fig.add_shape(type="line", x0=0, x1=1, y0=0, y1=0, line=dict(color=GREY, width=2))
+            fig.add_vline(x=fin["cutoff"], line_width=1, line_dash="dot", line_color=GREY)
+            for x in fin["parts"]:
+                fig.add_trace(go.Scatter(
+                    x=[x["p"]], y=[0], mode="markers", marker=dict(size=9, color="white", line=dict(color=GREY, width=2)),
+                    hovertemplate=f"{FINAL_MODEL_EN[x['model']]}: {x['p']:.2f}<extra></extra>"))
+            fig.add_trace(go.Scatter(
+                x=[fin["score"]], y=[0], mode="markers+text", text=[f"{fin['score']:.2f}"], textposition="top center",
+                marker=dict(size=18, color=ORANGE if fin["ransomware"] else BLUE, line=dict(color="white", width=2)),
+                hovertemplate=f"Final score: {fin['score']:.2f}<extra></extra>"))
+            for x, text, anchor in ((0, "benign", "left"), (1, "ransomware", "right")):
+                fig.add_annotation(x=x, y=-0.65, text=text, showarrow=False, xanchor=anchor,
+                                   font=dict(color=BLUE if x == 0 else ORANGE))
+            fig.update_layout(height=120, margin=dict(t=25, b=30, l=10, r=10), showlegend=False,
+                              xaxis=dict(range=[-0.03, 1.03], tickvals=[0, 0.5, 1], showgrid=False),
+                              yaxis=dict(visible=False, range=[-1, 1.2]))
+            st.plotly_chart(fig, width="stretch")
+        rows = [{"Model": FINAL_MODEL_EN[x["model"]], "Score / threshold": f"{x['score']:.2f} / {x['threshold']:.2f}",
+                 "0–1 score": f"{x['p']:.3f}", "Validation F1": f"{x['val_f1']:.3f}", "Weight": f"{x['weight']:.3f}",
+                 "Weight × 0–1 score": f"{x['contribution']:.3f}"} for x in fin["parts"]]
+        rows.append({"Model": "Final score (sum)", "Score / threshold": "", "0–1 score": "", "Validation F1": "",
+                     "Weight": f"{sum(x['weight'] for x in fin['parts']):.3f}",
+                     "Weight × 0–1 score": f"{fin['score']:.3f}"})
+        st.markdown("**How the final score is computed**")
+        st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
+        st.caption("Each model's score is mapped to 0–1 around its own threshold (a score at the threshold gives 0.5; "
+                   "the scale is the spread of that model's scores on the benign validation reports). The weights are "
+                   "proportional to each model's F1 on the validation set, whose ransomware families were not seen in "
+                   "training. The final score is the weighted sum; above 0.5 the report is flagged as ransomware. "
+                   "Grey circles on the line: the three models' 0–1 scores.")
+
+
 def explanation_charts(res):
     ex = res["explanation"].copy()
     ex["Category"] = ex.category.map(cat_name)
@@ -154,6 +203,7 @@ def show_result(res, sc, name):
     p, s, e = res["proto"], res["svm"], res["ensemble"]
     t = res["timing_ms"]
     st.markdown("---")
+    st.markdown("##### Decisions of the three models")
     c = st.columns(3)
     decision_card(c[0], "Prototype detector", "family-out, 4 prototypes per class", p["ransomware"], p["logit"],
                   p["threshold"], main=True)
@@ -164,6 +214,7 @@ def show_result(res, sc, name):
                f"and then fixed. Analysis time **{t['total_ms']:.0f} ms** (reading and input {t['parse_ms']:.0f} ms, "
                f"prototype score and explanation {t['model_ms']:.0f} ms, TF-IDF and ensemble {t['baseline_ms']:.0f} ms). "
                f"Observed categories: {int((res['counts'] > 0).sum())}/16, total events: {int(res['counts'].sum()):,}.")
+    final_card(res["final"])
 
     info = sc.lookup(res["content_hash"])
     with st.expander("Record in the dataset (for verification only; not given to the model)", expanded=True):

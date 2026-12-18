@@ -523,7 +523,7 @@ st.title("Prototype-Based Detection of Unseen Ransomware Families")
 st.caption("CSE492 Graduation Project | RanDS behaviour reports | CPU only")
 if section.startswith("Unseen"):
     st.sidebar.markdown("""
-**Main experiment:** verified ransomware families (231 families), EXE reports, family-disjoint split, 3 seeds
+**Main experiment:** verified ransomware families (227 families), EXE reports, family-disjoint split, 3 seeds
 
 **Threshold:** 1% false alarm rate on validation benign reports
 
